@@ -1,0 +1,4 @@
+cohort,mismatches,chrom,preferred_mid,other_mid
+control_hg19,1,chr20,4857632,22493221
+control_hg19,1,chr6,26104223,170191018
+control_hg19,1,chr6,101051833,11046009

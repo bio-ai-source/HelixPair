@@ -1,0 +1,11 @@
+panel,pair,rep,blocks,coop_log_ratio,external_log_ratio,agreement,emsa_compressed_n,emsa_canonical_n
+A-idealized_omega_values,Sox15Oct4,1,4,-4.001681784436254,-7.598451183952756,True,3,3
+A-idealized_omega_values,Sox15Oct4,2,3,-4.795466123547492,-7.598451183952756,True,3,3
+A-idealized_omega_values,Sox18Oct4,1,3,1.906885533311711,0.6901142534560863,True,6,4
+A-idealized_omega_values,Sox18Oct4,2,1,-0.49950235990225167,0.6901142534560863,False,6,4
+A-idealized_omega_values,Sox5Oct4,1,4,0.8890262818126831,0.17934287283317743,True,3,3
+A-idealized_omega_values,Sox5Oct4,2,4,0.6748719853880703,0.17934287283317743,True,3,3
+B-Nanog_omega_values,Sox2K57EOct4,1,4,-0.16241765450732282,0.223399426884584,False,28,16
+B-Nanog_omega_values,Sox2K57EOct4,2,4,-0.4579426751401039,0.223399426884584,False,28,16
+B-Nanog_omega_values,Sox5Oct4,1,4,0.8890262818126831,1.3276077134617006,True,4,14
+B-Nanog_omega_values,Sox5Oct4,2,4,0.6748719853880703,1.3276077134617006,True,4,14

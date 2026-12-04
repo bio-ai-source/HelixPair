@@ -1,0 +1,17 @@
+cohort,mismatches,role,loci,eligible_windows,baseline_windows,discarded_ambiguous,ERG_hg19,retention,ERG_2h,ERG_0h,ERG_18h
+control_hg19,0,preferred_only,0,22838,22838,0,,,,,
+control_hg19,0,other_only,1,22838,22838,0,1.0,1.0,,,
+control_hg19,0,mixed,0,22838,22838,0,,,,,
+control_hg19,0,neither,22837,22838,22838,0,0.6404956868240137,0.8511771832260513,,,
+control_hg19,1,preferred_only,9,22838,22838,0,0.6666666666666666,0.9259259259259258,,,
+control_hg19,1,other_only,19,22838,22838,0,0.7368421052631579,0.8245614035087719,,,
+control_hg19,1,mixed,0,22838,22838,0,,,,,
+control_hg19,1,neither,22810,22838,22838,0,0.6404208680403332,0.8511763846266257,,,
+independent_DHT,0,preferred_only,0,3872,3890,18,,,,,
+independent_DHT,0,other_only,0,3872,3890,18,,,,,
+independent_DHT,0,mixed,0,3872,3890,18,,,,,
+independent_DHT,0,neither,3872,3872,3890,18,,,0.38171487603305787,0.2453512396694215,0.38145661157024796
+independent_DHT,1,preferred_only,1,3872,3890,18,,,0.0,0.0,0.0
+independent_DHT,1,other_only,2,3872,3890,18,,,0.5,0.5,0.5
+independent_DHT,1,mixed,0,3872,3890,18,,,,,
+independent_DHT,1,neither,3869,3872,3890,18,,,0.38175239079865597,0.24528301886792453,0.3814939260790902

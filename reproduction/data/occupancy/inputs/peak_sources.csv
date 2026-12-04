@@ -1,0 +1,8 @@
+accession,factor,treatment,replicate,genome,file,url,sha256
+GSM2537231,HOXB13,siCtl,1,hg19,GSM2537231.bed.gz,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2537nnn/GSM2537231/suppl/GSM2537231_VCaP_siCtl_HOXB13_rep1_calledpeaks.bed.gz,3580a5b795659bfd1e3e3fa42ea2a947b8052ae30ca8ac8f805beb2b49391336
+GSM2537232,HOXB13,siCtl,2,hg19,GSM2537232.bed.gz,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2537nnn/GSM2537232/suppl/GSM2537232_VCaP_siCtl_HOXB13_rep2_calledpeaks.bed.gz,737b13fb131f459169744a94d777776b71abd041d9183eecf281426ccac28050
+GSM2537233,HOXB13,siCtl,3,hg19,GSM2537233.bed.gz,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2537nnn/GSM2537233/suppl/GSM2537233_VCaP_siCtl_HOXB13_rep3_calledpeaks.bed.gz,f6e4d298fcf85900c56f04e83d5ee335f04f8f917043953a2487c8f6448cc0f8
+GSM2537234,HOXB13,siERG,1,hg19,GSM2537234.bed.gz,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2537nnn/GSM2537234/suppl/GSM2537234_VCaP_siERG_HOXB13_rep1_calledpeaks.bed.gz,132f33e720df38d2d9d9132be786b1ff72fbb76c8056f5cd7d06ace2087dc3de
+GSM2537235,HOXB13,siERG,2,hg19,GSM2537235.bed.gz,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2537nnn/GSM2537235/suppl/GSM2537235_VCaP_siERG_HOXB13_rep2_calledpeaks.bed.gz,15b08b88e4e7d2bf7a30daf96ce5e41c9676ba697d7f0433683c0dc8d2051d15
+GSM2537236,HOXB13,siERG,3,hg19,GSM2537236.bed.gz,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2537nnn/GSM2537236/suppl/GSM2537236_VCaP_siERG_HOXB13_rep3_calledpeaks.bed.gz,c79eaecc35152d846637cbba3a707aedf1d4b472485089cd131b217d0efa435d
+GSM2612457,ERG,external_VCaP,1,hg19,GSM2612457.bed.gz,https://ftp.ncbi.nlm.nih.gov/geo/samples/GSM2612nnn/GSM2612457/suppl/GSM2612457_G2_ERG_peaks.bed.gz,50b696b464931dd631caacd77689eb8875b8ca9e457bf2da6c25bacdd44b7888

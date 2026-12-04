@@ -1,0 +1,121 @@
+{
+  "covered": 980,
+  "exact": 213,
+  "supported": 190,
+  "passed": 50,
+  "witness": 138,
+  "unresolved": 52,
+  "class_wide_positives": 0,
+  "nested": 25,
+  "flips": [
+    "ETV2_TBX6",
+    "SPIB_FLI1",
+    "TGIF2_RFX3"
+  ],
+  "quality": [
+    39,
+    160
+  ],
+  "quality_and_reads": [
+    30,
+    130
+  ],
+  "screen_only": [
+    328,
+    762
+  ],
+  "held_end": [
+    612,
+    754
+  ],
+  "held_end_markov": 594,
+  "count_TF_interval": [
+    0.7702157783046288,
+    0.8489698820118518
+  ],
+  "held_pair": [
+    222,
+    332
+  ],
+  "held_pair_both": 203,
+  "held_pair_markov": 211,
+  "pair_TF_interval": [
+    0.5497076579383025,
+    0.7731941236299922
+  ],
+  "cross": [
+    {
+      "classification": "passed_examined",
+      "k": 1,
+      "n": 5,
+      "j": 6,
+      "m": 17,
+      "difference": -0.15294117647058825,
+      "lower": -0.4386059694360032,
+      "upper": 0.3080519959026608,
+      "fisher_p": 1.0,
+      "leave_one_TF_min": -0.375,
+      "leave_one_TF_max": -0.0625
+    },
+    {
+      "classification": "passed_classification_original",
+      "k": 0,
+      "n": 6,
+      "j": 7,
+      "m": 16,
+      "difference": -0.4375,
+      "lower": -0.6682144360118811,
+      "upper": 0.004097862380478601,
+      "fisher_p": 0.12064921662444883,
+      "leave_one_TF_min": -0.5,
+      "leave_one_TF_max": -0.35714285714285715
+    },
+    {
+      "classification": "passed_classification_nested",
+      "k": 0,
+      "n": 4,
+      "j": 7,
+      "m": 18,
+      "difference": -0.3888888888888889,
+      "lower": -0.613809583977621,
+      "upper": 0.13506550589922933,
+      "fisher_p": 0.2631578947368421,
+      "leave_one_TF_min": -0.46153846153846156,
+      "leave_one_TF_max": -0.3125
+    }
+  ],
+  "sim": [
+    {
+      "endpoint": "null, count supported",
+      "k": 3,
+      "n": 192,
+      "rate": 0.015625,
+      "lower": 0.005327893387868189,
+      "upper": 0.04492427936429986
+    },
+    {
+      "endpoint": "coupled, supported and correctly selected",
+      "k": 35,
+      "n": 64,
+      "rate": 0.546875,
+      "lower": 0.4257359722005412,
+      "upper": 0.6627055221938833
+    },
+    {
+      "endpoint": "all planted pairs, correct location",
+      "k": 35,
+      "n": 210,
+      "rate": 0.16666666666666666,
+      "lower": 0.12234699633555329,
+      "upper": 0.2229623708373022
+    },
+    {
+      "endpoint": "exclusion, count supported",
+      "k": 83,
+      "n": 190,
+      "rate": 0.4368421052631579,
+      "lower": 0.36825894495223976,
+      "upper": 0.5079285324531986
+    }
+  ]
+}

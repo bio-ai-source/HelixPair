@@ -1,0 +1,8 @@
+* text=auto
+# Replay verifies the deposited bytes, including the original line endings.
+/reproduction/** -text
+/src/helixpair_reader/examples/** -text
+
+# Figures and workbooks are binary artifacts, including text-heavy vector PDFs.
+*.pdf binary
+*.xlsx binary

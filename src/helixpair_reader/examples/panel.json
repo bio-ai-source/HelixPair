@@ -1,0 +1,16 @@
+{
+  "complete_joint_support": true,
+  "independent_confirmation": true,
+  "left": {"states": ["A1", "A2"], "input": [0.5,0.5], "selected": [0.5,0.5], "centre": [1,1]},
+  "right": {"states": ["B1", "B2"], "input": [0.5,0.5], "selected": [0.5,0.5], "centre": [1,1]},
+  "target_joint": [[0.5,0],[0,0.5]],
+  "background_joint": [[0,0.5],[0.5,0]],
+  "target_count": 180,
+  "background_count": 120,
+  "target_exposure": 1,
+  "background_exposure": 1,
+  "tau": 0.02,
+  "zeta": 0.01,
+  "alpha": 0.025,
+  "reference_pairs": [{"name": "feasible_shift", "left": [1.15,0.85], "right": [1.15,0.85]}]
+}

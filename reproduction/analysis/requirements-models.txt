@@ -1,0 +1,10 @@
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+matplotlib==3.11.1
+openpyxl==3.1.5
+scikit-learn==1.9.0
+pyarrow==25.0.0
+torch==2.11.0
+requests==2.33.1
+pyprobound @ git+https://github.com/BussemakerLab/PyProBound.git@3422c04c53a3138ac9a495c23edf4fda27d43454

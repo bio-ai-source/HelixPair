@@ -1,0 +1,7 @@
+TF,label,run,url,full_md5
+ERG,1,ERR1895124,https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR189/004/ERR1895124/ERR1895124.fastq.gz,483b0831ac8fe65c5bdd0a80109a0259
+ERG,0,ERR1896321,https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR189/001/ERR1896321/ERR1896321.fastq.gz,b8afcb213551f21d90838f2e1960e1df
+HOXA10,1,ERR1895204,https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR189/004/ERR1895204/ERR1895204.fastq.gz,e4ee5011a3c382b5fada87eabce74f5d
+HOXA10,0,ERR1896061,https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR189/001/ERR1896061/ERR1896061.fastq.gz,e1ac01fe9260a71f8ec1f7432872afb0
+HOXC11,1,ERR1895212,https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR189/002/ERR1895212/ERR1895212.fastq.gz,6d9ed1d7f609dae2e8e2d8252c04c6bc
+HOXC11,0,ERR1896420,https://ftp.sra.ebi.ac.uk/vol1/fastq/ERR189/000/ERR1896420/ERR1896420.fastq.gz,9e253a29b90259516461148aa0b1338d

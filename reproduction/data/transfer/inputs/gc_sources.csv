@@ -1,0 +1,5 @@
+accession,assay,member,member_sha256,rows,url
+GSM5232900,ETS1_only,Cooperative-gcPBM-1.0.0/data/probe_files/clean/ETS1_only_pr_clean.csv,2dd920220952c2d826e80f5b22146917354c86e2a1fd9a8615275578e17f3e14,71960,https://zenodo.org/api/records/8209036/files/Cooperative-gcPBM-1.0.0.zip/content
+GSM5232901,ETS1_RUNX1,Cooperative-gcPBM-1.0.0/data/probe_files/clean/ETS1_RUNX1_pr_clean.csv,820f46bf36369a47933e7ce212c57c5623983bfa4df87dbd73d7bc5602350860,71960,https://zenodo.org/api/records/8209036/files/Cooperative-gcPBM-1.0.0.zip/content
+GSM5232902,RUNX1_only,Cooperative-gcPBM-1.0.0/data/probe_files/clean/RUNX1_only_pr_clean.csv,b5e77f6cd5dfb17ea9a1dc98694c9f6c4ff58f94489d0a603eb21041d3614113,71960,https://zenodo.org/api/records/8209036/files/Cooperative-gcPBM-1.0.0.zip/content
+GSM5232903,RUNX1_ETS1,Cooperative-gcPBM-1.0.0/data/probe_files/clean/RUNX1_ETS1_pr_clean.csv,41c5cad3d1784daf11eea9b98c2efcd871657faca904394a7da0b6918b949f28,71960,https://zenodo.org/api/records/8209036/files/Cooperative-gcPBM-1.0.0.zip/content

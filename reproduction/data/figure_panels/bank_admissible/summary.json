@@ -1,0 +1,44 @@
+{
+ "pairs": 23,
+ "tfs": 16,
+ "zeta": 0.01,
+ "sd_S_mean": 1.9369740596932803,
+ "seed_rms_centred_mean": 0.24950484326216582,
+ "seed_top5_mean": 0.9124072110286321,
+ "probound_rms_centred_mean": 1.628647091163893,
+ "probound_top5_mean": 0.4257206208425721,
+ "admissible": {
+  "0.001": {
+   "rms_centred_mean": 0.20575564496697543,
+   "rms_centred_median": 0.1825977600123981,
+   "top5_mean": 0.951219512195122,
+   "pairs_exceeding_seed_noise": 7
+  },
+  "0.0025": {
+   "rms_centred_mean": 0.317467757229664,
+   "rms_centred_median": 0.28323181153535726,
+   "top5_mean": 0.91983032873807,
+   "pairs_exceeding_seed_noise": 11
+  },
+  "0.005": {
+   "rms_centred_mean": 0.4303257232222486,
+   "rms_centred_median": 0.4085391196831568,
+   "top5_mean": 0.8905620360551432,
+   "pairs_exceeding_seed_noise": 19
+  },
+  "0.01": {
+   "rms_centred_mean": 0.5724920573619778,
+   "rms_centred_median": 0.5868608918015218,
+   "top5_mean": 0.8528101802757159,
+   "pairs_exceeding_seed_noise": 22
+  },
+  "0.02": {
+   "rms_centred_mean": 0.7573062704802125,
+   "rms_centred_median": 0.7633688267672476,
+   "top5_mean": 0.7985153764581124,
+   "pairs_exceeding_seed_noise": 23
+  }
+ },
+ "certified_top5_fraction_bio_mean": 0.7310710498409333,
+ "certified_top5_fraction_with_probound_mean": 0.3527716186252772
+}

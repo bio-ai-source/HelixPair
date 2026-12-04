@@ -1,0 +1,191 @@
+{
+  "cpu_workflows": {
+    "environment": {
+      "python": "3.12.16",
+      "packages": {
+        "numpy": "2.3.5",
+        "scipy": "1.17.0",
+        "pandas": "2.2.3",
+        "matplotlib": "3.10.8",
+        "openpyxl": "3.1.5",
+        "pymupdf": "1.26.6"
+      },
+      "platform": "Linux-6.18.64-x86_64-with-glibc2.41"
+    },
+    "scope": "Local CPU workflows executed on deposited inputs in isolated working copies via reproduce.py; numerical outputs matched supplied tables within rtol=1e-6 and atol=1e-7.",
+    "workflows": {
+      "biology": {
+        "steps": [
+          "analysis/sox_tests.py",
+          "analysis/chip_transport.py",
+          "analysis/atlas_coverage.py",
+          "analysis/figure_data.py",
+          "analysis/figure8.py",
+          "analysis/check_evidence.py",
+          "analysis/gcpbm.py",
+          "analysis/calibrate.py",
+          "analysis/geometry.py",
+          "analysis/opportunity.py",
+          "analysis/figure.py",
+          "analysis/verify.py"
+        ],
+        "verified_table_rows": {
+          "Source_Data_Figure_8.csv": 29,
+          "Source_Data_Supplementary_Figure_11.csv": 1755
+        },
+        "status": "complete"
+      },
+      "decision": {
+        "steps": [
+          "analysis/atlas_audit.py",
+          "analysis/atlas_reference_comparison.py",
+          "analysis/external_rank_check.py",
+          "analysis/panel_experiment.py",
+          "analysis/decision_yield.py",
+          "analysis/figures.py"
+        ],
+        "verified_table_rows": {
+          "data/binding/finite_trials.csv.gz": 6912,
+          "data/binding/finite_fixed_slots.csv": 24,
+          "data/binding/atlas_decisions.csv": 980,
+          "data/binding/atlas_reference_comparison.csv": 26,
+          "data/binding/atlas_reference_comparison_pairs.csv": 190,
+          "data/binding/external_rank_check.csv": 110,
+          "Source_Data_Figure_6.csv": 491
+        },
+        "status": "complete"
+      },
+      "figures": {
+        "steps": [
+          "analysis/replot_main.py",
+          "analysis/check_illustrations.py"
+        ],
+        "verified_table_rows": {
+          "data/figure_panels/panel_values.csv": 587
+        },
+        "status": "complete"
+      },
+      "pou-partners": {
+        "steps": [
+          "analysis/pou_partners.py"
+        ],
+        "verified_table_rows": {
+          "Source_Data_Supplementary_Table_52.csv": 9
+        },
+        "status": "complete"
+      },
+      "quick": {
+        "steps": [
+          "analysis/accession_example.py",
+          "analysis/atlas_audit.py",
+          "analysis/atlas_reference_comparison.py",
+          "analysis/external_rank_check.py",
+          "analysis/check_atlas_sources.py",
+          "analysis/reproduce_theory_summaries.py"
+        ],
+        "verified_table_rows": {
+          "data/binding/accession_profile.csv": 200,
+          "data/binding/atlas_decisions.csv": 980,
+          "data/binding/atlas_reference_comparison.csv": 26,
+          "data/binding/atlas_reference_comparison_pairs.csv": 190,
+          "data/binding/external_rank_check.csv": 110
+        },
+        "status": "complete"
+      }
+    },
+    "workbook_checks": {
+      "Supplementary_Data_2.xlsx": {
+        "Reference comparison": [
+          26,
+          10
+        ],
+        "Reference comparison pairs": [
+          190,
+          15
+        ]
+      }
+    }
+  },
+  "reader": {
+    "reader_version": "1.0.1",
+    "unit_tests_passed": 6,
+    "unit_tests_run": 6,
+    "cli_commands_tested": [
+      "atlas",
+      "bank",
+      "panel",
+      "four-state",
+      "profile"
+    ],
+    "atlas_pairs": 213,
+    "empirical_decisions": {
+      "estimated_witness": 138,
+      "below_count_support": 23,
+      "unresolved": 52
+    },
+    "finite_decisions": [
+      "feasible_witness",
+      "unresolved",
+      "independent_excluded"
+    ],
+    "fastq_profile_cells": 100,
+    "eligible_reads": 77768,
+    "total_reads": 77771,
+    "four_state_rows": 4212
+  },
+  "model_training_and_extended_checks": {
+    "environment": {
+      "python": "3.11.14",
+      "packages": {
+        "numpy": "2.4.6",
+        "scipy": "1.17.1",
+        "pandas": "3.0.5",
+        "matplotlib": "3.11.1",
+        "torch": "2.11.0+cu128"
+      }
+    },
+    "scope": "Checks recorded in the model training environment of reduced-budget family-disjoint training, Coop-seq models, target-labelled pilots, reference resampling and genomic inputs. Table 1 ensemble summaries are available in Supplementary Data 1.",
+    "models_workflow": {
+      "steps": 3,
+      "verified_tables": {
+        "data/binding/cap_disjoint.csv": {
+          "rows": 138,
+          "exact_values": true
+        },
+        "data/binding/coop_comparison.csv": {
+          "rows": 48,
+          "exact_values": true
+        }
+      },
+      "status": "complete"
+    },
+    "additional_checks": {
+      "verified_tables": {
+        "data/binding/additional_batch_sensitivity.csv": 8,
+        "data/binding/target_geometry.csv": 3,
+        "data/binding/target_comparison.csv": 12,
+        "data/binding/target_predictions.csv.gz": 3072,
+        "data/transfer/inputs/gcpbm_spots.csv.gz": 71960,
+        "hg19_reference_windows": 71825,
+        "hg38_reference_windows": 3890
+      },
+      "independent_rescore_smoke_test": {
+        "pair": "HOXC11_ERG",
+        "draws": 250002,
+        "reference_comparisons": 12
+      },
+      "CAP_reconstructed_tensor_hashes": 13
+    }
+  },
+  "additional_four_state_source_checks": {
+    "frozen_donor_artifact_sha256": "2165a1353824a79803595329831ba5e9bcf658c41ac4e884b6699938ac9c1541",
+    "donor_geometry_folds": 20,
+    "single_base_edits": 943,
+    "target_conditions": 6,
+    "recounted_runs": 96,
+    "recounted_fastq_records": 66223387,
+    "verified_run_insert_counts": 31104,
+    "compared_reaction_insert_rows": 7776,
+    "scope": "Source-data and raw-read checks reported with the archived counts. The nine-comparison scoring replay is recorded under cpu_workflows."
+  }
+}

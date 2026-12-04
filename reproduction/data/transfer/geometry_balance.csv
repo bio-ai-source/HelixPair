@@ -1,0 +1,17 @@
+cohort,mismatches,covariate,matched_mean_difference,standardized_difference
+control_hg19,0,log_strength,,
+control_hg19,0,log_width,,
+control_hg19,0,gc,,
+control_hg19,0,control_support,,
+control_hg19,1,log_strength,0.3048434639595756,0.45074348787397106
+control_hg19,1,log_width,0.6110142073144287,1.0946503606954425
+control_hg19,1,gc,-0.046550290939318284,-0.6905540716875942
+control_hg19,1,control_support,0.0,0.0
+independent_DHT,0,log_strength,,
+independent_DHT,0,log_width,,
+independent_DHT,0,gc,,
+independent_DHT,0,control_support,,
+independent_DHT,1,log_strength,,
+independent_DHT,1,log_width,,
+independent_DHT,1,gc,,
+independent_DHT,1,control_support,,

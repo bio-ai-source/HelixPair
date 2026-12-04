@@ -1,0 +1,15 @@
+{
+  "pair": "POU4F1_ERG",
+  "barcode": "TCGAAC40NGAT",
+  "batch": "YYII",
+  "winner_row": 1,
+  "gap": 0,
+  "atlas_C": 1.028721146529703,
+  "independent_C": 0.1451629899401672,
+  "fastq_records": 77771,
+  "eligible_inserts": 77768,
+  "independent_occurrences": 24,
+  "ordered_ids": 1336,
+  "unordered_pairs": 1329,
+  "assay_units": 1394
+}

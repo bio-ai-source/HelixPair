@@ -1,0 +1,535 @@
+[
+  {
+    "fold": "Ets / Homeodomain",
+    "train": [
+      "ATF3::GATA4",
+      "ATF3::RUNX2",
+      "ATOH1::TEAD4",
+      "EOMES::TEAD4",
+      "FOXI1::TEAD3",
+      "FOXI1::TEAD4",
+      "NEUROG2::TEAD4",
+      "NHLH1::TEAD4",
+      "TEAD4::CLOCK"
+    ],
+    "valid": [
+      "ATF3::TEAD4",
+      "NRL::TEAD4"
+    ],
+    "test": [
+      "HOXC10::ELF2",
+      "HOXC10::ERG",
+      "HOXC11::ERG"
+    ],
+    "source_runs": [
+      "ERR1895659",
+      "ERR1895861",
+      "ERR1895968",
+      "ERR1896143",
+      "ERR1896270",
+      "ERR1896313",
+      "ERR1896474",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1895756",
+      "ERR1895938",
+      "ERR1896529"
+    ]
+  },
+  {
+    "fold": "Ets / TEA",
+    "train": [
+      "ATF3::GATA4",
+      "ATF3::HOXC10",
+      "ATF3::ISX",
+      "ATF3::RUNX2",
+      "EOMES::OTP",
+      "FOXI1::POU3F1",
+      "NEUROG2::OTP"
+    ],
+    "valid": [
+      "ATF3::ISL2",
+      "FOXI1::OTP"
+    ],
+    "test": [
+      "ERG::TEAD4"
+    ],
+    "source_runs": [
+      "ERR1895833",
+      "ERR1896143",
+      "ERR1896270",
+      "ERR1896313",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1896177"
+    ]
+  },
+  {
+    "fold": "Ets / bHLH",
+    "train": [
+      "ATF3::GATA4",
+      "ATF3::HOXC10",
+      "ATF3::ISX",
+      "ATF3::RUNX2",
+      "EOMES::OTP",
+      "EOMES::TEAD4",
+      "FOXI1::POU3F1",
+      "FOXI1::TEAD3",
+      "FOXI1::TEAD4",
+      "HOXC11::TEAD4",
+      "POU3F2::TEAD4",
+      "PROP1::TEAD3"
+    ],
+    "valid": [
+      "ATF3::ISL2",
+      "ATF3::TEAD4",
+      "FOXI1::OTP",
+      "NRL::TEAD4"
+    ],
+    "test": [
+      "ATOH1::ERG",
+      "NHLH1::ERG"
+    ],
+    "source_runs": [
+      "ERR1895743",
+      "ERR1895833",
+      "ERR1895968",
+      "ERR1896143",
+      "ERR1896313",
+      "ERR1896353",
+      "ERR1896529",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1895659",
+      "ERR1895861"
+    ]
+  },
+  {
+    "fold": "Forkhead / Homeodomain",
+    "train": [
+      "ATF3::GATA4",
+      "ATF3::RUNX2",
+      "ATOH1::TEAD4",
+      "ELF2::TEAD4",
+      "EOMES::TEAD4",
+      "NEUROG2::TEAD4",
+      "NHLH1::TEAD4",
+      "NRL::TEAD4",
+      "TEAD4::CLOCK"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "ATF3::TEAD4"
+    ],
+    "test": [
+      "FOXI1::ISL2"
+    ],
+    "source_runs": [
+      "ERR1895659",
+      "ERR1895861",
+      "ERR1895872",
+      "ERR1895968",
+      "ERR1896143",
+      "ERR1896270",
+      "ERR1896313",
+      "ERR1896474",
+      "ERR1896574"
+    ],
+    "target_runs": [
+      "ERR1895833"
+    ]
+  },
+  {
+    "fold": "GATA / Homeodomain",
+    "train": [
+      "ATF3::RUNX2",
+      "ATOH1::TEAD4",
+      "ELF2::TEAD4",
+      "EOMES::TEAD4",
+      "FOXI1::ELF2",
+      "FOXI1::TEAD3",
+      "FOXI1::TEAD4",
+      "NEUROG2::TEAD4",
+      "NHLH1::TEAD4",
+      "TEAD4::CLOCK"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "ATF3::TEAD4",
+      "NRL::TEAD4"
+    ],
+    "test": [
+      "PROP1::GATA4"
+    ],
+    "source_runs": [
+      "ERR1895659",
+      "ERR1895833",
+      "ERR1895861",
+      "ERR1895872",
+      "ERR1895968",
+      "ERR1896143",
+      "ERR1896270",
+      "ERR1896474",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1895752"
+    ]
+  },
+  {
+    "fold": "GATA / T-box",
+    "train": [
+      "ATF3::HOXC10",
+      "ATF3::ISX",
+      "ATF3::RUNX2",
+      "ATOH1::TEAD4",
+      "ELF2::TEAD4",
+      "FOXI1::ELF2",
+      "FOXI1::POU3F1",
+      "FOXI1::TEAD3",
+      "FOXI1::TEAD4",
+      "HOXC11::TEAD4",
+      "NEUROG2::OTP",
+      "NEUROG2::TEAD4",
+      "NHLH1::TEAD4",
+      "POU3F2::TEAD4",
+      "PROP1::TEAD3",
+      "TEAD4::CLOCK"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "ATF3::ISL2",
+      "ATF3::TEAD4",
+      "FOXI1::OTP",
+      "NRL::TEAD4"
+    ],
+    "test": [
+      "EOMES::GATA4"
+    ],
+    "source_runs": [
+      "ERR1895659",
+      "ERR1895743",
+      "ERR1895833",
+      "ERR1895861",
+      "ERR1895872",
+      "ERR1895968",
+      "ERR1896270",
+      "ERR1896313",
+      "ERR1896353",
+      "ERR1896474",
+      "ERR1896529",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1895947"
+    ]
+  },
+  {
+    "fold": "GATA / TEA",
+    "train": [
+      "ATF3::HOXC10",
+      "ATF3::ISL2",
+      "ATF3::ISX",
+      "ATF3::RUNX2",
+      "EOMES::OTP",
+      "FOXI1::ELF2",
+      "FOXI1::POU3F1",
+      "NEUROG2::OTP"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "FOXI1::OTP"
+    ],
+    "test": [
+      "GATA4::TEAD4"
+    ],
+    "source_runs": [
+      "ERR1895833",
+      "ERR1896143",
+      "ERR1896270",
+      "ERR1896313",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1896211"
+    ]
+  },
+  {
+    "fold": "GATA / bHLH",
+    "train": [
+      "ATF3::HOXC10",
+      "ATF3::ISX",
+      "ATF3::RUNX2",
+      "ELF2::TEAD4",
+      "EOMES::OTP",
+      "EOMES::TEAD4",
+      "FOXI1::ELF2",
+      "FOXI1::POU3F1",
+      "FOXI1::TEAD3",
+      "FOXI1::TEAD4",
+      "HOXC11::TEAD4",
+      "NRL::TEAD4",
+      "POU3F2::TEAD4",
+      "PROP1::TEAD3"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "ATF3::ISL2",
+      "ATF3::TEAD4",
+      "FOXI1::OTP"
+    ],
+    "test": [
+      "ATOH1::GATA4",
+      "CLOCK::GATA4"
+    ],
+    "source_runs": [
+      "ERR1895743",
+      "ERR1895833",
+      "ERR1895872",
+      "ERR1895968",
+      "ERR1896143",
+      "ERR1896313",
+      "ERR1896353",
+      "ERR1896529",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1896336",
+      "ERR1896499"
+    ]
+  },
+  {
+    "fold": "Homeodomain / Runt",
+    "train": [
+      "ATF3::GATA4",
+      "ATOH1::TEAD4",
+      "ELF2::TEAD4",
+      "EOMES::TEAD4",
+      "FOXI1::ELF2",
+      "FOXI1::TEAD3",
+      "FOXI1::TEAD4",
+      "NEUROG2::TEAD4",
+      "NHLH1::TEAD4",
+      "TEAD4::CLOCK"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "ATF3::TEAD4",
+      "NRL::TEAD4"
+    ],
+    "test": [
+      "HOXC11::RUNX2"
+    ],
+    "source_runs": [
+      "ERR1895659",
+      "ERR1895833",
+      "ERR1895861",
+      "ERR1895872",
+      "ERR1895968",
+      "ERR1896143",
+      "ERR1896270",
+      "ERR1896313",
+      "ERR1896474",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1896529"
+    ]
+  },
+  {
+    "fold": "Homeodomain / TEA",
+    "train": [
+      "ATF3::GATA4",
+      "ATF3::RUNX2",
+      "FOXI1::ELF2"
+    ],
+    "valid": [
+      "ATF3::ERG"
+    ],
+    "test": [
+      "HOXC10::TEAD4"
+    ],
+    "source_runs": [
+      "ERR1895833",
+      "ERR1896313",
+      "ERR1896574"
+    ],
+    "target_runs": [
+      "ERR1895938"
+    ]
+  },
+  {
+    "fold": "Homeodomain / bHLH",
+    "train": [
+      "ATF3::GATA4",
+      "ATF3::RUNX2",
+      "ELF2::TEAD4",
+      "EOMES::TEAD4",
+      "FOXI1::ELF2",
+      "FOXI1::TEAD3",
+      "FOXI1::TEAD4",
+      "NRL::TEAD4"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "ATF3::TEAD4"
+    ],
+    "test": [
+      "ATOH1::HOXC10",
+      "ATOH1::ISL2",
+      "ATOH1::ISX",
+      "CLOCK::HOXC10",
+      "CLOCK::ISL2"
+    ],
+    "source_runs": [
+      "ERR1895833",
+      "ERR1895872",
+      "ERR1895968",
+      "ERR1896143",
+      "ERR1896313",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1895861",
+      "ERR1895914",
+      "ERR1896336",
+      "ERR1896499"
+    ]
+  },
+  {
+    "fold": "Runt / T-box",
+    "train": [
+      "ATF3::GATA4",
+      "ATF3::HOXC10",
+      "ATF3::ISX",
+      "ATOH1::TEAD4",
+      "ELF2::TEAD4",
+      "FOXI1::ELF2",
+      "FOXI1::POU3F1",
+      "FOXI1::TEAD3",
+      "FOXI1::TEAD4",
+      "HOXC11::TEAD4",
+      "NEUROG2::OTP",
+      "NEUROG2::TEAD4",
+      "NHLH1::TEAD4",
+      "POU3F2::TEAD4",
+      "PROP1::TEAD3",
+      "TEAD4::CLOCK"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "ATF3::ISL2",
+      "ATF3::TEAD4",
+      "FOXI1::OTP",
+      "NRL::TEAD4"
+    ],
+    "test": [
+      "EOMES::RUNX2"
+    ],
+    "source_runs": [
+      "ERR1895659",
+      "ERR1895743",
+      "ERR1895833",
+      "ERR1895861",
+      "ERR1895872",
+      "ERR1895968",
+      "ERR1896270",
+      "ERR1896313",
+      "ERR1896353",
+      "ERR1896474",
+      "ERR1896529",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1896143"
+    ]
+  },
+  {
+    "fold": "Runt / bHLH",
+    "train": [
+      "ATF3::GATA4",
+      "ATF3::HOXC10",
+      "ATF3::ISX",
+      "ELF2::TEAD4",
+      "EOMES::OTP",
+      "EOMES::TEAD4",
+      "FOXI1::ELF2",
+      "FOXI1::POU3F1",
+      "FOXI1::TEAD3",
+      "FOXI1::TEAD4",
+      "HOXC11::TEAD4",
+      "NRL::TEAD4",
+      "POU3F2::TEAD4",
+      "PROP1::TEAD3"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "ATF3::ISL2",
+      "ATF3::TEAD4",
+      "FOXI1::OTP"
+    ],
+    "test": [
+      "ATOH1::RUNX2",
+      "CLOCK::RUNX2"
+    ],
+    "source_runs": [
+      "ERR1895743",
+      "ERR1895833",
+      "ERR1895872",
+      "ERR1895968",
+      "ERR1896143",
+      "ERR1896313",
+      "ERR1896353",
+      "ERR1896529",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1895861",
+      "ERR1895914"
+    ]
+  },
+  {
+    "fold": "TEA / bHLH",
+    "train": [
+      "ATF3::GATA4",
+      "ATF3::HOXC10",
+      "ATF3::ISL2",
+      "ATF3::ISX",
+      "ATF3::RUNX2",
+      "EOMES::OTP",
+      "FOXI1::ELF2",
+      "FOXI1::POU3F1"
+    ],
+    "valid": [
+      "ATF3::ERG",
+      "FOXI1::OTP"
+    ],
+    "test": [
+      "CLOCK::TEAD3"
+    ],
+    "source_runs": [
+      "ERR1895833",
+      "ERR1896143",
+      "ERR1896313",
+      "ERR1896574",
+      "ERR1896588"
+    ],
+    "target_runs": [
+      "ERR1895914"
+    ]
+  }
+]

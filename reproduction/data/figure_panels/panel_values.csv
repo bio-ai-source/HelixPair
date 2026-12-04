@@ -1,0 +1,588 @@
+panel,item,group,quantity,value
+2a,HelixPair_tolerance_0.01,18-model mean,RMS change of the reference on held-out pair DNAs (logits),0.6767967742240011
+2a,HelixPair_tolerance_0.01,18-model mean,mean single-factor divergence (nats),0.0140631637871213
+2a,HelixPair_tolerance_0.01,18-model mean,s.d. of S* (logits),0.9760793242903996
+2a,HelixPair_tolerance_0.01,seed 11 fold 0,RMS change of the reference on held-out pair DNAs (logits),0.9543324108544192
+2a,HelixPair_tolerance_0.01,seed 11 fold 0,single-factor divergence (nats),0.0198818294330699
+2a,HelixPair_tolerance_0.01,seed 11 fold 1,RMS change of the reference on held-out pair DNAs (logits),1.0882630555813049
+2a,HelixPair_tolerance_0.01,seed 11 fold 1,single-factor divergence (nats),0.0174299876801698
+2a,HelixPair_tolerance_0.01,seed 11 fold 2,RMS change of the reference on held-out pair DNAs (logits),0.8558957797125554
+2a,HelixPair_tolerance_0.01,seed 11 fold 2,single-factor divergence (nats),0.012573699765582
+2a,HelixPair_tolerance_0.01,seed 11 fold 3,RMS change of the reference on held-out pair DNAs (logits),0.945405709914362
+2a,HelixPair_tolerance_0.01,seed 11 fold 3,single-factor divergence (nats),0.0150064757323814
+2a,HelixPair_tolerance_0.01,seed 11 fold 4,RMS change of the reference on held-out pair DNAs (logits),1.002095231700397
+2a,HelixPair_tolerance_0.01,seed 11 fold 4,single-factor divergence (nats),0.0170354425147162
+2a,HelixPair_tolerance_0.01,seed 11 fold 5,RMS change of the reference on held-out pair DNAs (logits),0.3873765667059511
+2a,HelixPair_tolerance_0.01,seed 11 fold 5,single-factor divergence (nats),0.0027621095414335
+2a,HelixPair_tolerance_0.01,seed 17 fold 0,RMS change of the reference on held-out pair DNAs (logits),0.8797731513141513
+2a,HelixPair_tolerance_0.01,seed 17 fold 0,single-factor divergence (nats),0.0178260129927367
+2a,HelixPair_tolerance_0.01,seed 17 fold 1,RMS change of the reference on held-out pair DNAs (logits),0.9863729308856444
+2a,HelixPair_tolerance_0.01,seed 17 fold 1,single-factor divergence (nats),0.0163985820961604
+2a,HelixPair_tolerance_0.01,seed 17 fold 2,RMS change of the reference on held-out pair DNAs (logits),0.8145771634686814
+2a,HelixPair_tolerance_0.01,seed 17 fold 2,single-factor divergence (nats),0.0128497851153887
+2a,HelixPair_tolerance_0.01,seed 17 fold 3,RMS change of the reference on held-out pair DNAs (logits),0.875751891117358
+2a,HelixPair_tolerance_0.01,seed 17 fold 3,single-factor divergence (nats),0.0143669107602098
+2a,HelixPair_tolerance_0.01,seed 17 fold 4,RMS change of the reference on held-out pair DNAs (logits),0.8680886547531054
+2a,HelixPair_tolerance_0.01,seed 17 fold 4,single-factor divergence (nats),0.0144519628856502
+2a,HelixPair_tolerance_0.01,seed 17 fold 5,RMS change of the reference on held-out pair DNAs (logits),0.2624839216092653
+2a,HelixPair_tolerance_0.01,seed 17 fold 5,single-factor divergence (nats),0.001701533870136
+2a,HelixPair_tolerance_0.01,seed 23 fold 0,RMS change of the reference on held-out pair DNAs (logits),0.8753040084958498
+2a,HelixPair_tolerance_0.01,seed 23 fold 0,single-factor divergence (nats),0.0190079704637382
+2a,HelixPair_tolerance_0.01,seed 23 fold 1,RMS change of the reference on held-out pair DNAs (logits),1.0281575269151315
+2a,HelixPair_tolerance_0.01,seed 23 fold 1,single-factor divergence (nats),0.0174260125981317
+2a,HelixPair_tolerance_0.01,seed 23 fold 2,RMS change of the reference on held-out pair DNAs (logits),0.8453579792274398
+2a,HelixPair_tolerance_0.01,seed 23 fold 2,single-factor divergence (nats),0.0133282780553931
+2a,HelixPair_tolerance_0.01,seed 23 fold 3,RMS change of the reference on held-out pair DNAs (logits),0.925040250420776
+2a,HelixPair_tolerance_0.01,seed 23 fold 3,single-factor divergence (nats),0.0181340993044554
+2a,HelixPair_tolerance_0.01,seed 23 fold 4,RMS change of the reference on held-out pair DNAs (logits),1.0004204673406385
+2a,HelixPair_tolerance_0.01,seed 23 fold 4,single-factor divergence (nats),0.020571065179206
+2a,HelixPair_tolerance_0.01,seed 23 fold 5,RMS change of the reference on held-out pair DNAs (logits),0.2960894114808712
+2a,HelixPair_tolerance_0.01,seed 23 fold 5,single-factor divergence (nats),0.0023851901796257
+2a,HelixPair_unconstrained,18-model mean,RMS change of the reference on held-out pair DNAs (logits),1.7341171450347252
+2a,HelixPair_unconstrained,18-model mean,mean single-factor divergence (nats),0.0790993521334766
+2a,HelixPair_unconstrained,seed 11 fold 0,RMS change of the reference on held-out pair DNAs (logits),1.305378073607193
+2a,HelixPair_unconstrained,seed 11 fold 0,single-factor divergence (nats),0.0349742164497117
+2a,HelixPair_unconstrained,seed 11 fold 1,RMS change of the reference on held-out pair DNAs (logits),2.294089794315402
+2a,HelixPair_unconstrained,seed 11 fold 1,single-factor divergence (nats),0.1118469037264473
+2a,HelixPair_unconstrained,seed 11 fold 2,RMS change of the reference on held-out pair DNAs (logits),2.2260688321203914
+2a,HelixPair_unconstrained,seed 11 fold 2,single-factor divergence (nats),0.0994357903475749
+2a,HelixPair_unconstrained,seed 11 fold 3,RMS change of the reference on held-out pair DNAs (logits),1.850091504714369
+2a,HelixPair_unconstrained,seed 11 fold 3,single-factor divergence (nats),0.0905198711474778
+2a,HelixPair_unconstrained,seed 11 fold 4,RMS change of the reference on held-out pair DNAs (logits),1.812956682975072
+2a,HelixPair_unconstrained,seed 11 fold 4,single-factor divergence (nats),0.0764028600036553
+2a,HelixPair_unconstrained,seed 11 fold 5,RMS change of the reference on held-out pair DNAs (logits),1.6310824306189264
+2a,HelixPair_unconstrained,seed 11 fold 5,single-factor divergence (nats),0.0614044812702258
+2a,HelixPair_unconstrained,seed 17 fold 0,RMS change of the reference on held-out pair DNAs (logits),2.327278276321381
+2a,HelixPair_unconstrained,seed 17 fold 0,single-factor divergence (nats),0.1056677324588244
+2a,HelixPair_unconstrained,seed 17 fold 1,RMS change of the reference on held-out pair DNAs (logits),2.0787686744823164
+2a,HelixPair_unconstrained,seed 17 fold 1,single-factor divergence (nats),0.0767415198205883
+2a,HelixPair_unconstrained,seed 17 fold 2,RMS change of the reference on held-out pair DNAs (logits),2.191477175364668
+2a,HelixPair_unconstrained,seed 17 fold 2,single-factor divergence (nats),0.1016685480249606
+2a,HelixPair_unconstrained,seed 17 fold 3,RMS change of the reference on held-out pair DNAs (logits),1.8608638402920976
+2a,HelixPair_unconstrained,seed 17 fold 3,single-factor divergence (nats),0.0850223256593837
+2a,HelixPair_unconstrained,seed 17 fold 4,RMS change of the reference on held-out pair DNAs (logits),1.805564667240264
+2a,HelixPair_unconstrained,seed 17 fold 4,single-factor divergence (nats),0.0723972602867174
+2a,HelixPair_unconstrained,seed 17 fold 5,RMS change of the reference on held-out pair DNAs (logits),1.6320086993673433
+2a,HelixPair_unconstrained,seed 17 fold 5,single-factor divergence (nats),0.0548707888194726
+2a,HelixPair_unconstrained,seed 23 fold 0,RMS change of the reference on held-out pair DNAs (logits),2.114303557617928
+2a,HelixPair_unconstrained,seed 23 fold 0,single-factor divergence (nats),0.0898875349142039
+2a,HelixPair_unconstrained,seed 23 fold 1,RMS change of the reference on held-out pair DNAs (logits),2.2168413271518883
+2a,HelixPair_unconstrained,seed 23 fold 1,single-factor divergence (nats),0.0861415497418561
+2a,HelixPair_unconstrained,seed 23 fold 2,RMS change of the reference on held-out pair DNAs (logits),1.7436001912525791
+2a,HelixPair_unconstrained,seed 23 fold 2,single-factor divergence (nats),0.0612106375299899
+2a,HelixPair_unconstrained,seed 23 fold 3,RMS change of the reference on held-out pair DNAs (logits),1.6076604587618917
+2a,HelixPair_unconstrained,seed 23 fold 3,single-factor divergence (nats),0.0692732080609971
+2a,HelixPair_unconstrained,seed 23 fold 4,RMS change of the reference on held-out pair DNAs (logits),1.5708092335754802
+2a,HelixPair_unconstrained,seed 23 fold 4,single-factor divergence (nats),0.0605572175158451
+2a,HelixPair_unconstrained,seed 23 fold 5,RMS change of the reference on held-out pair DNAs (logits),2.133816561582237
+2a,HelixPair_unconstrained,seed 23 fold 5,single-factor divergence (nats),0.0857658926246471
+2a,refits of the reference network,seeds 11-17,RMS difference between two refits on held-out pair DNAs (logits),1.0475773366297207
+2a,refits of the reference network,seeds 11-17,single-factor divergence between two refits (nats),0.0257426895332425
+2a,refits of the reference network,seeds 11-23,RMS difference between two refits on held-out pair DNAs (logits),1.0501084739869777
+2a,refits of the reference network,seeds 11-23,single-factor divergence between two refits (nats),0.0271012145878016
+2a,refits of the reference network,seeds 17-23,RMS difference between two refits on held-out pair DNAs (logits),0.9614861098392972
+2a,refits of the reference network,seeds 17-23,single-factor divergence between two refits (nats),0.0231654616944884
+2b,HelixPair_tolerance_0.01,decile 0,RMS change of the reference (logits),1.2505472498143315
+2b,HelixPair_tolerance_0.01,decile 0,mean curvature p(1-p),0.0055466023001889
+2b,HelixPair_tolerance_0.01,decile 1,RMS change of the reference (logits),0.8302768871532659
+2b,HelixPair_tolerance_0.01,decile 1,mean curvature p(1-p),0.0353188931852239
+2b,HelixPair_tolerance_0.01,decile 2,RMS change of the reference (logits),0.6164334134858668
+2b,HelixPair_tolerance_0.01,decile 2,mean curvature p(1-p),0.0844203336717535
+2b,HelixPair_tolerance_0.01,decile 3,RMS change of the reference (logits),0.4807740432984986
+2b,HelixPair_tolerance_0.01,decile 3,mean curvature p(1-p),0.131861731867149
+2b,HelixPair_tolerance_0.01,decile 4,RMS change of the reference (logits),0.3960603833552805
+2b,HelixPair_tolerance_0.01,decile 4,mean curvature p(1-p),0.1703653714038666
+2b,HelixPair_tolerance_0.01,decile 5,RMS change of the reference (logits),0.3482021997038458
+2b,HelixPair_tolerance_0.01,decile 5,mean curvature p(1-p),0.1997412971970605
+2b,HelixPair_tolerance_0.01,decile 6,RMS change of the reference (logits),0.314508478669849
+2b,HelixPair_tolerance_0.01,decile 6,mean curvature p(1-p),0.2209424836933447
+2b,HelixPair_tolerance_0.01,decile 7,RMS change of the reference (logits),0.2999657409474134
+2b,HelixPair_tolerance_0.01,decile 7,mean curvature p(1-p),0.2355595959262034
+2b,HelixPair_tolerance_0.01,decile 8,RMS change of the reference (logits),0.295377427856071
+2b,HelixPair_tolerance_0.01,decile 8,mean curvature p(1-p),0.2447505668969894
+2b,HelixPair_tolerance_0.01,decile 9,RMS change of the reference (logits),0.2973380029745673
+2b,HelixPair_tolerance_0.01,decile 9,mean curvature p(1-p),0.2492592001882421
+2b,HelixPair_unconstrained,decile 0,RMS change of the reference (logits),2.759533523203474
+2b,HelixPair_unconstrained,decile 0,mean curvature p(1-p),0.0055466023001889
+2b,HelixPair_unconstrained,decile 1,RMS change of the reference (logits),1.9235188028817112
+2b,HelixPair_unconstrained,decile 1,mean curvature p(1-p),0.0353188931852239
+2b,HelixPair_unconstrained,decile 2,RMS change of the reference (logits),1.3971749423673332
+2b,HelixPair_unconstrained,decile 2,mean curvature p(1-p),0.0844203336717535
+2b,HelixPair_unconstrained,decile 3,RMS change of the reference (logits),1.1016791666385612
+2b,HelixPair_unconstrained,decile 3,mean curvature p(1-p),0.131861731867149
+2b,HelixPair_unconstrained,decile 4,RMS change of the reference (logits),0.9039787882003052
+2b,HelixPair_unconstrained,decile 4,mean curvature p(1-p),0.1703653714038666
+2b,HelixPair_unconstrained,decile 5,RMS change of the reference (logits),0.7609659594704714
+2b,HelixPair_unconstrained,decile 5,mean curvature p(1-p),0.1997412971970605
+2b,HelixPair_unconstrained,decile 6,RMS change of the reference (logits),0.6731279608375034
+2b,HelixPair_unconstrained,decile 6,mean curvature p(1-p),0.2209424836933447
+2b,HelixPair_unconstrained,decile 7,RMS change of the reference (logits),0.6155743705590049
+2b,HelixPair_unconstrained,decile 7,mean curvature p(1-p),0.2355595959262034
+2b,HelixPair_unconstrained,decile 8,RMS change of the reference (logits),0.5990455881640484
+2b,HelixPair_unconstrained,decile 8,mean curvature p(1-p),0.2447505668969894
+2b,HelixPair_unconstrained,decile 9,RMS change of the reference (logits),0.5880161868883468
+2b,HelixPair_unconstrained,decile 9,mean curvature p(1-p),0.2492592001882421
+2c,zeta=0,18-model ensemble,source-calibrated BCE on the 23 held-out pairs,0.5640139157363441
+2c,zeta=0,18-model mean,RMS change of the reference on held-out pair DNAs (logits),0.1654065355431718
+2c,zeta=0,mean over models,RMS change of the reference on held-out single-factor DNAs (logits),0.2348011038769733
+2c,zeta=0.001,18-model ensemble,source-calibrated BCE on the 23 held-out pairs,0.5637983003486542
+2c,zeta=0.001,18-model mean,RMS change of the reference on held-out pair DNAs (logits),0.1758818745579279
+2c,zeta=0.001,mean over models,RMS change of the reference on held-out single-factor DNAs (logits),0.2534406024233613
+2c,zeta=0.0025,18-model ensemble,source-calibrated BCE on the 23 held-out pairs,0.558745071839472
+2c,zeta=0.0025,18-model mean,RMS change of the reference on held-out pair DNAs (logits),0.4378223407114877
+2c,zeta=0.0025,mean over models,RMS change of the reference on held-out single-factor DNAs (logits),0.4266678790658967
+2c,zeta=0.005,18-model ensemble,source-calibrated BCE on the 23 held-out pairs,0.5589925960315353
+2c,zeta=0.005,18-model mean,RMS change of the reference on held-out pair DNAs (logits),0.5653916399748237
+2c,zeta=0.005,mean over models,RMS change of the reference on held-out single-factor DNAs (logits),0.5083103634787512
+2c,zeta=0.01,18-model ensemble,source-calibrated BCE on the 23 held-out pairs,0.5597797941719246
+2c,zeta=0.01,18-model mean,RMS change of the reference on held-out pair DNAs (logits),0.6767967742240011
+2c,zeta=0.01,mean over models,RMS change of the reference on held-out single-factor DNAs (logits),0.594289907381597
+2c,zeta=0.02,18-model ensemble,source-calibrated BCE on the 23 held-out pairs,0.5610752296343534
+2c,zeta=0.02,18-model mean,RMS change of the reference on held-out pair DNAs (logits),0.6811802917266259
+2c,zeta=0.02,mean over models,RMS change of the reference on held-out single-factor DNAs (logits),0.6105082843140524
+2c,zeta=0.04,18-model ensemble,source-calibrated BCE on the 23 held-out pairs,0.5592096407245097
+2c,zeta=0.04,18-model mean,RMS change of the reference on held-out pair DNAs (logits),1.3916509662878933
+2c,zeta=0.04,mean over models,RMS change of the reference on held-out single-factor DNAs (logits),1.1315229760982477
+2c,zeta=0.08,18-model ensemble,source-calibrated BCE on the 23 held-out pairs,0.5596206764994035
+2c,zeta=0.08,18-model mean,RMS change of the reference on held-out pair DNAs (logits),1.3859663696027973
+2c,zeta=0.08,mean over models,RMS change of the reference on held-out single-factor DNAs (logits),1.1320775788652335
+2c,zeta=inf,18-model ensemble,source-calibrated BCE on the 23 held-out pairs,0.5596206764994035
+2c,zeta=inf,18-model mean,RMS change of the reference on held-out pair DNAs (logits),1.3859663696027973
+2c,zeta=inf,mean over models,RMS change of the reference on held-out single-factor DNAs (logits),1.1320775788652335
+2d,ATOH1::ERG,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.3560975609756097
+2d,ATOH1::ERG,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6185365853658535
+2d,ATOH1::ERG,per TF pair,within-pair variance share of the reference change,0.7686715285666497
+2d,ATOH1::GATA4,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.5756097560975609
+2d,ATOH1::GATA4,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6112195121951218
+2d,ATOH1::GATA4,per TF pair,within-pair variance share of the reference change,0.3276234352667185
+2d,ATOH1::HOXC10,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.6682926829268293
+2d,ATOH1::HOXC10,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6048780487804878
+2d,ATOH1::HOXC10,per TF pair,within-pair variance share of the reference change,0.2665568632069446
+2d,ATOH1::ISL2,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.6878048780487804
+2d,ATOH1::ISL2,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6146341463414634
+2d,ATOH1::ISL2,per TF pair,within-pair variance share of the reference change,0.3017801168115588
+2d,ATOH1::ISX,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.7219512195121951
+2d,ATOH1::ISX,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6448780487804877
+2d,ATOH1::ISX,per TF pair,within-pair variance share of the reference change,0.3972975107119937
+2d,ATOH1::RUNX2,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.5609756097560976
+2d,ATOH1::RUNX2,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6199999999999999
+2d,ATOH1::RUNX2,per TF pair,within-pair variance share of the reference change,0.4134922580815181
+2d,CLOCK::GATA4,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.4390243902439024
+2d,CLOCK::GATA4,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6434146341463414
+2d,CLOCK::GATA4,per TF pair,within-pair variance share of the reference change,0.5794437700625468
+2d,CLOCK::HOXC10,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.4780487804878048
+2d,CLOCK::HOXC10,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6092682926829267
+2d,CLOCK::HOXC10,per TF pair,within-pair variance share of the reference change,0.4971274437780354
+2d,CLOCK::ISL2,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.5121951219512195
+2d,CLOCK::ISL2,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6282926829268293
+2d,CLOCK::ISL2,per TF pair,within-pair variance share of the reference change,0.5643917684826631
+2d,CLOCK::RUNX2,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.4292682926829268
+2d,CLOCK::RUNX2,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6970731707317073
+2d,CLOCK::RUNX2,per TF pair,within-pair variance share of the reference change,0.7258951556737444
+2d,CLOCK::TEAD3,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.4292682926829268
+2d,CLOCK::TEAD3,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6546341463414633
+2d,CLOCK::TEAD3,per TF pair,within-pair variance share of the reference change,0.6403891573407486
+2d,ELF2::HOXC10,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.5756097560975609
+2d,ELF2::HOXC10,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6726829268292682
+2d,ELF2::HOXC10,per TF pair,within-pair variance share of the reference change,0.4703171224619678
+2d,EOMES::GATA4,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.5902439024390244
+2d,EOMES::GATA4,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6297560975609755
+2d,EOMES::GATA4,per TF pair,within-pair variance share of the reference change,0.3230352648686307
+2d,EOMES::RUNX2,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.5463414634146342
+2d,EOMES::RUNX2,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.5990243902439024
+2d,EOMES::RUNX2,per TF pair,within-pair variance share of the reference change,0.4558494703854879
+2d,ERG::HOXC10,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.4780487804878048
+2d,ERG::HOXC10,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6697560975609755
+2d,ERG::HOXC10,per TF pair,within-pair variance share of the reference change,0.7385441977236888
+2d,ERG::HOXC11,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.4341463414634146
+2d,ERG::HOXC11,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6302439024390243
+2d,ERG::HOXC11,per TF pair,within-pair variance share of the reference change,0.765151897704834
+2d,ERG::NHLH1,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.3463414634146341
+2d,ERG::NHLH1,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6424390243902438
+2d,ERG::NHLH1,per TF pair,within-pair variance share of the reference change,0.7753850439371759
+2d,ERG::TEAD4,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.3609756097560975
+2d,ERG::TEAD4,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.7531707317073171
+2d,ERG::TEAD4,per TF pair,within-pair variance share of the reference change,0.5536958257676059
+2d,FOXI1::ISL2,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.4634146341463415
+2d,FOXI1::ISL2,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.7375609756097561
+2d,FOXI1::ISL2,per TF pair,within-pair variance share of the reference change,0.5837263697698358
+2d,GATA4::PROP1,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.624390243902439
+2d,GATA4::PROP1,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.6043902439024389
+2d,GATA4::PROP1,per TF pair,within-pair variance share of the reference change,0.4250687409080214
+2d,GATA4::TEAD4,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.5609756097560976
+2d,GATA4::TEAD4,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.8107317073170732
+2d,GATA4::TEAD4,per TF pair,within-pair variance share of the reference change,0.4052077067589457
+2d,HOXC10::TEAD4,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.5707317073170731
+2d,HOXC10::TEAD4,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.784390243902439
+2d,HOXC10::TEAD4,per TF pair,within-pair variance share of the reference change,0.3966198727440584
+2d,HOXC11::RUNX2,per TF pair,fraction of top-5% DNAs retained under a change of reference,0.6585365853658537
+2d,HOXC11::RUNX2,per TF pair,fraction of top-5% DNAs shared by two halves of the checkpoints at a fixed reference,0.613170731707317
+2d,HOXC11::RUNX2,per TF pair,within-pair variance share of the reference change,0.3857116421084679
+2e,ATOH1::ERG,per TF pair,interaction enrichment under M0 (logits),-0.8103911027865253
+2e,ATOH1::ERG,per TF pair,interaction enrichment under the model's own reference (logits),0.0158906060959478
+2e,ATOH1::GATA4,per TF pair,interaction enrichment under M0 (logits),-0.0743527901966368
+2e,ATOH1::GATA4,per TF pair,interaction enrichment under the model's own reference (logits),-0.0290284777462027
+2e,ATOH1::HOXC10,per TF pair,interaction enrichment under M0 (logits),-0.1216394379036955
+2e,ATOH1::HOXC10,per TF pair,interaction enrichment under the model's own reference (logits),-0.07491537987875
+2e,ATOH1::ISL2,per TF pair,interaction enrichment under M0 (logits),-0.1435281420648254
+2e,ATOH1::ISL2,per TF pair,interaction enrichment under the model's own reference (logits),-0.086690679555665
+2e,ATOH1::ISX,per TF pair,interaction enrichment under M0 (logits),-0.4475528387417093
+2e,ATOH1::ISX,per TF pair,interaction enrichment under the model's own reference (logits),-0.1950480714059179
+2e,ATOH1::RUNX2,per TF pair,interaction enrichment under M0 (logits),-0.0782042631172619
+2e,ATOH1::RUNX2,per TF pair,interaction enrichment under the model's own reference (logits),-0.0187433017771797
+2e,CLOCK::GATA4,per TF pair,interaction enrichment under M0 (logits),-0.2948331161046933
+2e,CLOCK::GATA4,per TF pair,interaction enrichment under the model's own reference (logits),-0.1061781038658343
+2e,CLOCK::HOXC10,per TF pair,interaction enrichment under M0 (logits),-0.2826516021437631
+2e,CLOCK::HOXC10,per TF pair,interaction enrichment under the model's own reference (logits),-0.1080045991731352
+2e,CLOCK::ISL2,per TF pair,interaction enrichment under M0 (logits),-0.6800525246265148
+2e,CLOCK::ISL2,per TF pair,interaction enrichment under the model's own reference (logits),-0.2044618744697991
+2e,CLOCK::RUNX2,per TF pair,interaction enrichment under M0 (logits),-1.2709103222248737
+2e,CLOCK::RUNX2,per TF pair,interaction enrichment under the model's own reference (logits),-0.1289401453006186
+2e,CLOCK::TEAD3,per TF pair,interaction enrichment under M0 (logits),0.1867132448763995
+2e,CLOCK::TEAD3,per TF pair,interaction enrichment under the model's own reference (logits),0.306432078839647
+2e,ELF2::HOXC10,per TF pair,interaction enrichment under M0 (logits),-0.2454235576734301
+2e,ELF2::HOXC10,per TF pair,interaction enrichment under the model's own reference (logits),-0.0889271614010928
+2e,EOMES::GATA4,per TF pair,interaction enrichment under M0 (logits),-0.0233784748952656
+2e,EOMES::GATA4,per TF pair,interaction enrichment under the model's own reference (logits),-0.0052402926445043
+2e,EOMES::RUNX2,per TF pair,interaction enrichment under M0 (logits),-0.1385985254872442
+2e,EOMES::RUNX2,per TF pair,interaction enrichment under the model's own reference (logits),-0.0468267711913175
+2e,ERG::HOXC10,per TF pair,interaction enrichment under M0 (logits),-0.9517736302563106
+2e,ERG::HOXC10,per TF pair,interaction enrichment under the model's own reference (logits),-0.0351592281354075
+2e,ERG::HOXC11,per TF pair,interaction enrichment under M0 (logits),-1.1139881695048135
+2e,ERG::HOXC11,per TF pair,interaction enrichment under the model's own reference (logits),-0.0181559675742795
+2e,ERG::NHLH1,per TF pair,interaction enrichment under M0 (logits),-0.8893807518113337
+2e,ERG::NHLH1,per TF pair,interaction enrichment under the model's own reference (logits),0.0199247538798045
+2e,ERG::TEAD4,per TF pair,interaction enrichment under M0 (logits),1.4674231722598656
+2e,ERG::TEAD4,per TF pair,interaction enrichment under the model's own reference (logits),0.5507139267356994
+2e,FOXI1::ISL2,per TF pair,interaction enrichment under M0 (logits),-0.6660257195882322
+2e,FOXI1::ISL2,per TF pair,interaction enrichment under the model's own reference (logits),-0.1810133071010208
+2e,GATA4::PROP1,per TF pair,interaction enrichment under M0 (logits),-0.641903113731486
+2e,GATA4::PROP1,per TF pair,interaction enrichment under the model's own reference (logits),-0.2384562871142408
+2e,GATA4::TEAD4,per TF pair,interaction enrichment under M0 (logits),0.9768225608536972
+2e,GATA4::TEAD4,per TF pair,interaction enrichment under the model's own reference (logits),0.3800482002770829
+2e,HOXC10::TEAD4,per TF pair,interaction enrichment under M0 (logits),0.6932945761386059
+2e,HOXC10::TEAD4,per TF pair,interaction enrichment under the model's own reference (logits),0.2667433201748639
+2e,HOXC11::RUNX2,per TF pair,interaction enrichment under M0 (logits),-0.1921067648829396
+2e,HOXC11::RUNX2,per TF pair,interaction enrichment under the model's own reference (logits),-0.165336948058678
+2f,ATOH1::ERG,per TF pair,correlation of spacing/orientation profiles under the two references,0.4822137116623597
+2f,ATOH1::GATA4,per TF pair,correlation of spacing/orientation profiles under the two references,0.6859296484605126
+2f,ATOH1::HOXC10,per TF pair,correlation of spacing/orientation profiles under the two references,0.7869089702759913
+2f,ATOH1::ISL2,per TF pair,correlation of spacing/orientation profiles under the two references,0.887940841855132
+2f,ATOH1::ISX,per TF pair,correlation of spacing/orientation profiles under the two references,0.6085468405588133
+2f,ATOH1::RUNX2,per TF pair,correlation of spacing/orientation profiles under the two references,0.8753665348903366
+2f,CLOCK::GATA4,per TF pair,correlation of spacing/orientation profiles under the two references,0.5367165014384986
+2f,CLOCK::HOXC10,per TF pair,correlation of spacing/orientation profiles under the two references,0.8069511972036558
+2f,CLOCK::ISL2,per TF pair,correlation of spacing/orientation profiles under the two references,0.4721575220709815
+2f,CLOCK::RUNX2,per TF pair,correlation of spacing/orientation profiles under the two references,0.1963539407868857
+2f,CLOCK::TEAD3,per TF pair,correlation of spacing/orientation profiles under the two references,0.7203432668098724
+2f,ELF2::HOXC10,per TF pair,correlation of spacing/orientation profiles under the two references,0.722414264915503
+2f,EOMES::GATA4,per TF pair,correlation of spacing/orientation profiles under the two references,0.9187308340987116
+2f,EOMES::RUNX2,per TF pair,correlation of spacing/orientation profiles under the two references,0.9452598438446316
+2f,ERG::HOXC10,per TF pair,correlation of spacing/orientation profiles under the two references,0.1680843210184436
+2f,ERG::HOXC11,per TF pair,correlation of spacing/orientation profiles under the two references,0.2025967963047992
+2f,ERG::NHLH1,per TF pair,correlation of spacing/orientation profiles under the two references,0.1963668334919818
+2f,ERG::TEAD4,per TF pair,correlation of spacing/orientation profiles under the two references,0.7170880154309761
+2f,FOXI1::ISL2,per TF pair,correlation of spacing/orientation profiles under the two references,0.7019418961277002
+2f,GATA4::PROP1,per TF pair,correlation of spacing/orientation profiles under the two references,0.798610248122227
+2f,GATA4::TEAD4,per TF pair,correlation of spacing/orientation profiles under the two references,0.8821802820442928
+2f,HOXC10::TEAD4,per TF pair,correlation of spacing/orientation profiles under the two references,0.9512444641243823
+2f,HOXC11::RUNX2,per TF pair,correlation of spacing/orientation profiles under the two references,0.9338448408293616
+3a,Network vs ProBound,2048 DNAs,RMS difference between model classes on held-out pair DNAs (logits),2.034777687634544
+3a,Network vs ProBound,32768 DNAs,RMS difference between model classes on held-out pair DNAs (logits),1.820963993957672
+3a,Network vs biophysical,16384 DNAs,RMS difference between model classes on held-out pair DNAs (logits),1.8094677805265584
+3a,Network vs biophysical,2048 DNAs,RMS difference between model classes on held-out pair DNAs (logits),2.4049458663459555
+3a,Network vs biophysical,32768 DNAs,RMS difference between model classes on held-out pair DNAs (logits),1.7686634376902353
+3a,Network vs biophysical,4096 DNAs,RMS difference between model classes on held-out pair DNAs (logits),2.029573142184788
+3a,Network vs biophysical,8192 DNAs,RMS difference between model classes on held-out pair DNAs (logits),1.8548709789925188
+3a,"Two fits, biophysical",16384 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),0.2306694099869789
+3a,"Two fits, biophysical",2048 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),0.6244261749452126
+3a,"Two fits, biophysical",32768 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),0.3192777405102572
+3a,"Two fits, biophysical",4096 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),0.9539162831712358
+3a,"Two fits, biophysical",8192 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),0.1585328769908641
+3a,"Two fits, network",16384 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),0.9711373158266544
+3a,"Two fits, network",2048 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),1.0197234159401278
+3a,"Two fits, network",32768 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),0.886356559301451
+3a,"Two fits, network",4096 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),1.089774302295626
+3a,"Two fits, network",8192 DNAs,RMS difference between two seeds on held-out pair DNAs (logits),1.0962917583425948
+3a,s.d. of the interaction,2048 DNAs,s.d. of S* (logits),0.9760793242903996
+3b,ATF3,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),1.859162734972216
+3b,ATF3,"Biophysical, 33k",RMS difference between two seeds (logits),0.2793585741606146
+3b,ATF3,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.0511857765151123
+3b,ATF3,"Network, 2k",RMS difference between the references of the two experiments (logits),1.2784095823117598
+3b,ATF3,"Network, 2k",RMS difference between two seeds (logits),1.1617295720767462
+3b,ATF3,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),0.0426400279922007
+3b,ELF2,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),1.1300791688617473
+3b,ELF2,"Biophysical, 33k",RMS difference between two seeds (logits),0.1297522668462816
+3b,ELF2,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.0700580020734674
+3b,ELF2,"Network, 2k",RMS difference between the references of the two experiments (logits),1.582988068217224
+3b,ELF2,"Network, 2k",RMS difference between two seeds (logits),0.910727142455714
+3b,ELF2,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),0.0810705217937434
+3b,ERG,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),1.1886808045242128
+3b,ERG,"Biophysical, 33k",RMS difference between two seeds (logits),0.1754609042611084
+3b,ERG,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.0501080354849802
+3b,ERG,"Network, 2k",RMS difference between the references of the two experiments (logits),2.0399503340365177
+3b,ERG,"Network, 2k",RMS difference between two seeds (logits),1.256255978348842
+3b,ERG,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),0.0889859597382056
+3b,FOXI1,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),3.465302245955863
+3b,FOXI1,"Biophysical, 33k",RMS difference between two seeds (logits),0.2877186632034524
+3b,FOXI1,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.4622744915114106
+3b,FOXI1,"Network, 2k",RMS difference between the references of the two experiments (logits),1.9482818790605727
+3b,FOXI1,"Network, 2k",RMS difference between two seeds (logits),0.6868308774074513
+3b,FOXI1,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),0.2544624563433343
+3b,HOXC10,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),0.6209232321914032
+3b,HOXC10,"Biophysical, 33k",RMS difference between two seeds (logits),0.1745809638091123
+3b,HOXC10,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.035102717524558
+3b,HOXC10,"Network, 2k",RMS difference between the references of the two experiments (logits),0.7580782989819681
+3b,HOXC10,"Network, 2k",RMS difference between two seeds (logits),0.5025451694432252
+3b,HOXC10,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),0.0258003703536172
+3b,HOXC11,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),0.4855184789769209
+3b,HOXC11,"Biophysical, 33k",RMS difference between two seeds (logits),0.4403009588126538
+3b,HOXC11,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.0013684058982146
+3b,HOXC11,"Network, 2k",RMS difference between the references of the two experiments (logits),0.4798233637954753
+3b,HOXC11,"Network, 2k",RMS difference between two seeds (logits),0.5893731965457901
+3b,HOXC11,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),-0.0029032169900901
+3b,ISX,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),1.7777275376632609
+3b,ISX,"Biophysical, 33k",RMS difference between two seeds (logits),0.6774440341663333
+3b,ISX,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.043523923038781
+3b,ISX,"Network, 2k",RMS difference between the references of the two experiments (logits),1.0405369316878206
+3b,ISX,"Network, 2k",RMS difference between two seeds (logits),0.7635318893532679
+3b,ISX,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),0.0275620895410212
+3b,NEUROG2,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),0.6979537443243857
+3b,NEUROG2,"Biophysical, 33k",RMS difference between two seeds (logits),0.1218131826477739
+3b,NEUROG2,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.0294447744156055
+3b,NEUROG2,"Network, 2k",RMS difference between the references of the two experiments (logits),0.3496541290015132
+3b,NEUROG2,"Network, 2k",RMS difference between two seeds (logits),0.3402959826778507
+3b,NEUROG2,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),0.002354161193111
+3b,NHLH1,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),0.56546511540783
+3b,NHLH1,"Biophysical, 33k",RMS difference between two seeds (logits),0.0582476545647305
+3b,NHLH1,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.0130143274736918
+3b,NHLH1,"Network, 2k",RMS difference between the references of the two experiments (logits),0.3129003092419668
+3b,NHLH1,"Network, 2k",RMS difference between two seeds (logits),0.3894331039563588
+3b,NHLH1,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),-0.0002186593619428
+3b,NRL,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),0.4899747588450753
+3b,NRL,"Biophysical, 33k",RMS difference between two seeds (logits),0.1250119891312303
+3b,NRL,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.0145249171562682
+3b,NRL,"Network, 2k",RMS difference between the references of the two experiments (logits),0.8795677173900811
+3b,NRL,"Network, 2k",RMS difference between two seeds (logits),0.4577561920812345
+3b,NRL,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),0.0140191538547033
+3b,PROP1,"Biophysical, 33k",RMS difference between the references of the two experiments (logits),1.1218931141555697
+3b,PROP1,"Biophysical, 33k",RMS difference between two seeds (logits),0.1647357257312506
+3b,PROP1,"Biophysical, 33k",loss of held-out likelihood with the reference of the other experiment (nats),0.0091365809204858
+3b,PROP1,"Network, 2k",RMS difference between the references of the two experiments (logits),0.9898299271945328
+3b,PROP1,"Network, 2k",RMS difference between two seeds (logits),0.7331082519658497
+3b,PROP1,"Network, 2k",loss of held-out likelihood with the reference of the other experiment (nats),0.023881115429066
+3c,tolerance 0,"2,048 DNAs","RMS change of the reference, mean of 18 models (logits)",0.1654065355431718
+3c,tolerance 0,"32,768 DNAs","RMS change of the reference, mean of 18 models (logits)",0.2477542208903621
+3c,tolerance 0.0025,"2,048 DNAs","RMS change of the reference, mean of 18 models (logits)",0.4378223407114877
+3c,tolerance 0.0025,"32,768 DNAs","RMS change of the reference, mean of 18 models (logits)",0.2730451748722737
+3c,tolerance 0.01,"2,048 DNAs","RMS change of the reference, mean of 18 models (logits)",0.6767967742240011
+3c,tolerance 0.01,"32,768 DNAs","RMS change of the reference, mean of 18 models (logits)",0.6591354702705801
+3c,tolerance inf,"2,048 DNAs","RMS change of the reference, mean of 18 models (logits)",1.3859663696027973
+3c,tolerance inf,"32,768 DNAs","RMS change of the reference, mean of 18 models (logits)",1.3577306162310208
+3d,Biophysical model,2048 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.0854718981972428
+3d,Biophysical model,2048 DNAs,"share retained, highest pair",0.3560975609756097
+3d,Biophysical model,2048 DNAs,"share retained, lowest pair",0.0097560975609756
+3d,Biophysical model,32768 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.1149522799575821
+3d,Biophysical model,32768 DNAs,"share retained, highest pair",0.5365853658536586
+3d,Biophysical model,32768 DNAs,"share retained, lowest pair",0.0097560975609756
+3d,Published ProBound,2048 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.0800443458980044
+3d,Published ProBound,2048 DNAs,"share retained, highest pair",0.5463414634146342
+3d,Published ProBound,2048 DNAs,"share retained, lowest pair",0.0
+3d,Published ProBound,32768 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.0835920177383592
+3d,Published ProBound,32768 DNAs,"share retained, highest pair",0.5658536585365853
+3d,Published ProBound,32768 DNAs,"share retained, lowest pair",0.0
+3d,Refit,2048 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.272605160834217
+3d,Refit,2048 DNAs,"share retained, highest pair",0.7073170731707318
+3d,Refit,2048 DNAs,"share retained, lowest pair",0.1382113821138211
+3d,Refit,32768 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.2841286673736302
+3d,Refit,32768 DNAs,"share retained, highest pair",0.5723577235772358
+3d,Refit,32768 DNAs,"share retained, lowest pair",0.1121951219512195
+3d,Second experiment,2048 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.6108818011257036
+3d,Second experiment,2048 DNAs,"share retained, highest pair",0.926829268292683
+3d,Second experiment,2048 DNAs,"share retained, lowest pair",0.0536585365853658
+3d,Second experiment,32768 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.6724202626641651
+3d,Second experiment,32768 DNAs,"share retained, highest pair",0.8731707317073171
+3d,Second experiment,32768 DNAs,"share retained, lowest pair",0.0195121951219512
+3d,"Tolerance, $\zeta=0.01$",2048 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.5247083775185578
+3d,"Tolerance, $\zeta=0.01$",2048 DNAs,"share retained, highest pair",0.7219512195121951
+3d,"Tolerance, $\zeta=0.01$",2048 DNAs,"share retained, lowest pair",0.3463414634146341
+3d,"Tolerance, $\zeta=0.01$",32768 DNAs,share of the top 5% of DNAs retained (mean over TF pairs),0.520254506892895
+3d,"Tolerance, $\zeta=0.01$",32768 DNAs,"share retained, highest pair",0.7073170731707317
+3d,"Tolerance, $\zeta=0.01$",32768 DNAs,"share retained, lowest pair",0.3463414634146341
+3e,Experiments,quantile 0.1,"RMS difference of the pair reference, centred within pair (logits)",0.91795340393272
+3e,Experiments,quantile 0.25,"RMS difference of the pair reference, centred within pair (logits)",1.1640363518745305
+3e,Experiments,quantile 0.5,"RMS difference of the pair reference, centred within pair (logits)",1.473929519573936
+3e,Experiments,quantile 0.75,"RMS difference of the pair reference, centred within pair (logits)",1.835007015813035
+3e,Experiments,quantile 0.9,"RMS difference of the pair reference, centred within pair (logits)",2.1220723684375624
+3e,Model classes,quantile 0.1,"RMS difference of the pair reference, centred within pair (logits)",1.2614087027296337
+3e,Model classes,quantile 0.25,"RMS difference of the pair reference, centred within pair (logits)",1.5044105132279488
+3e,Model classes,quantile 0.5,"RMS difference of the pair reference, centred within pair (logits)",1.7467254872347655
+3e,Model classes,quantile 0.75,"RMS difference of the pair reference, centred within pair (logits)",2.0433279137543
+3e,Model classes,quantile 0.9,"RMS difference of the pair reference, centred within pair (logits)",2.2529753407388613
+3e,Two fits,quantile 0.1,"RMS difference of the pair reference, centred within pair (logits)",0.0961183515564294
+3e,Two fits,quantile 0.25,"RMS difference of the pair reference, centred within pair (logits)",0.1171903228498255
+3e,Two fits,quantile 0.5,"RMS difference of the pair reference, centred within pair (logits)",0.149632133547394
+3e,Two fits,quantile 0.75,"RMS difference of the pair reference, centred within pair (logits)",0.2058593819406068
+3e,Two fits,quantile 0.9,"RMS difference of the pair reference, centred within pair (logits)",0.3500892551283018
+4a,two fits,,centred RMS between seeds (logits),0.2495048432621658
+4a,zeta 0.001,,"exhibited change of the pair reference, centred RMS, mean of 23 pairs (logits)",0.2057556449669754
+4a,zeta 0.0025,,"exhibited change of the pair reference, centred RMS, mean of 23 pairs (logits)",0.317467757229664
+4a,zeta 0.005,,"exhibited change of the pair reference, centred RMS, mean of 23 pairs (logits)",0.4303257232222486
+4a,zeta 0.01,,"exhibited change of the pair reference, centred RMS, mean of 23 pairs (logits)",0.5724920573619778
+4a,zeta 0.02,,"exhibited change of the pair reference, centred RMS, mean of 23 pairs (logits)",0.7573062704802125
+4b,ATOH1::ERG,,exhibited change at zeta 0.01 (logits),0.5997448130641784
+4b,ATOH1::ERG,,larger centred RMS between two fits (logits),0.161197615744036
+4b,ATOH1::GATA4,,exhibited change at zeta 0.01 (logits),0.1960407822448268
+4b,ATOH1::GATA4,,larger centred RMS between two fits (logits),0.2009316427919737
+4b,ATOH1::HOXC10,,exhibited change at zeta 0.01 (logits),0.3209225276032979
+4b,ATOH1::HOXC10,,larger centred RMS between two fits (logits),0.1893345007634977
+4b,ATOH1::ISL2,,exhibited change at zeta 0.01 (logits),0.3589691962529653
+4b,ATOH1::ISL2,,larger centred RMS between two fits (logits),0.1518213728233584
+4b,ATOH1::ISX,,exhibited change at zeta 0.01 (logits),0.7935479102619796
+4b,ATOH1::ISX,,larger centred RMS between two fits (logits),0.5823210157031826
+4b,ATOH1::RUNX2,,exhibited change at zeta 0.01 (logits),0.416346618073779
+4b,ATOH1::RUNX2,,larger centred RMS between two fits (logits),0.2855174485112027
+4b,CLOCK::GATA4,,exhibited change at zeta 0.01 (logits),0.5428157807027928
+4b,CLOCK::GATA4,,larger centred RMS between two fits (logits),0.2835722975663596
+4b,CLOCK::HOXC10,,exhibited change at zeta 0.01 (logits),0.5868608918015218
+4b,CLOCK::HOXC10,,larger centred RMS between two fits (logits),0.3214860511426566
+4b,CLOCK::ISL2,,exhibited change at zeta 0.01 (logits),0.8536830119887118
+4b,CLOCK::ISL2,,larger centred RMS between two fits (logits),0.2994419214419722
+4b,CLOCK::RUNX2,,exhibited change at zeta 0.01 (logits),1.050536351584677
+4b,CLOCK::RUNX2,,larger centred RMS between two fits (logits),0.4056906122681404
+4b,CLOCK::TEAD3,,exhibited change at zeta 0.01 (logits),0.4243748842341009
+4b,CLOCK::TEAD3,,larger centred RMS between two fits (logits),0.3378696784490001
+4b,ELF2::HOXC10,,exhibited change at zeta 0.01 (logits),0.3591165969710166
+4b,ELF2::HOXC10,,larger centred RMS between two fits (logits),0.1871551865318955
+4b,EOMES::GATA4,,exhibited change at zeta 0.01 (logits),0.2486595779110827
+4b,EOMES::GATA4,,larger centred RMS between two fits (logits),0.2032985688870994
+4b,EOMES::RUNX2,,exhibited change at zeta 0.01 (logits),0.5069259479180946
+4b,EOMES::RUNX2,,larger centred RMS between two fits (logits),0.288483353780918
+4b,ERG::HOXC10,,exhibited change at zeta 0.01 (logits),0.6252064238370982
+4b,ERG::HOXC10,,larger centred RMS between two fits (logits),0.2195298384660792
+4b,ERG::HOXC11,,exhibited change at zeta 0.01 (logits),0.676801490907244
+4b,ERG::HOXC11,,larger centred RMS between two fits (logits),0.5057362373881232
+4b,ERG::NHLH1,,exhibited change at zeta 0.01 (logits),0.7042341983724532
+4b,ERG::NHLH1,,larger centred RMS between two fits (logits),0.14807771923456
+4b,ERG::TEAD4,,exhibited change at zeta 0.01 (logits),0.7465509406955287
+4b,ERG::TEAD4,,larger centred RMS between two fits (logits),0.2306133187982986
+4b,FOXI1::ISL2,,exhibited change at zeta 0.01 (logits),0.6499166580151268
+4b,FOXI1::ISL2,,larger centred RMS between two fits (logits),0.3016074930463209
+4b,GATA4::PROP1,,exhibited change at zeta 0.01 (logits),0.9205847333682174
+4b,GATA4::PROP1,,larger centred RMS between two fits (logits),0.3274619886013393
+4b,GATA4::TEAD4,,exhibited change at zeta 0.01 (logits),0.4860951578768636
+4b,GATA4::TEAD4,,larger centred RMS between two fits (logits),0.2600231762654536
+4b,HOXC10::TEAD4,,exhibited change at zeta 0.01 (logits),0.4095501186516784
+4b,HOXC10::TEAD4,,larger centred RMS between two fits (logits),0.2517806203098352
+4b,HOXC11::RUNX2,,exhibited change at zeta 0.01 (logits),0.6898327069882534
+4b,HOXC11::RUNX2,,larger centred RMS between two fits (logits),0.5426973385056106
+4c,"k=1, 16,384 pair DNAs",,"top-5% retained, exchange of reference",0.4378101802757158
+4c,"k=1, 16,384 pair DNAs",,"top-5% retained, two disjoint ensembles",0.399644750795334
+4c,"k=1, 2,048 pair DNAs",,"top-5% retained, exchange of reference",0.3752969247083775
+4c,"k=1, 2,048 pair DNAs",,"top-5% retained, two disjoint ensembles",0.3765058324496289
+4c,"k=2, 16,384 pair DNAs",,"top-5% retained, exchange of reference",0.507306468716861
+4c,"k=2, 16,384 pair DNAs",,"top-5% retained, two disjoint ensembles",0.5265482502651114
+4c,"k=2, 2,048 pair DNAs",,"top-5% retained, exchange of reference",0.4373700954400848
+4c,"k=2, 2,048 pair DNAs",,"top-5% retained, two disjoint ensembles",0.4968239660657476
+4c,"k=3, 16,384 pair DNAs",,"top-5% retained, exchange of reference",0.5326352067868505
+4c,"k=3, 16,384 pair DNAs",,"top-5% retained, two disjoint ensembles",0.607847295864263
+4c,"k=3, 2,048 pair DNAs",,"top-5% retained, exchange of reference",0.4705196182396606
+4c,"k=3, 2,048 pair DNAs",,"top-5% retained, two disjoint ensembles",0.5700636267232237
+4c,"k=6, 16,384 pair DNAs",,"top-5% retained, exchange of reference",0.5639925768822905
+4c,"k=6, 16,384 pair DNAs",,"top-5% retained, two disjoint ensembles",0.7115217391304347
+4c,"k=6, 2,048 pair DNAs",,"top-5% retained, exchange of reference",0.5022534464475079
+4c,"k=6, 2,048 pair DNAs",,"top-5% retained, two disjoint ensembles",0.6820731707317073
+4c,"k=9, 16,384 pair DNAs",,"top-5% retained, exchange of reference",0.5749946977730647
+4c,"k=9, 16,384 pair DNAs",,"top-5% retained, two disjoint ensembles",0.7623170731707316
+4c,"k=9, 2,048 pair DNAs",,"top-5% retained, exchange of reference",0.5076458112407211
+4c,"k=9, 2,048 pair DNAs",,"top-5% retained, two disjoint ensembles",0.7306468716861082
+7b,five-condition panel,core,"Pearson r, attributed versus measured interaction edit",0.0976257218280204
+7b,five-condition panel,core,edits plotted,3435.0
+7c,five-condition panel,measured,"Pearson r, attributed versus measured interaction edit",0.6049130741515144
+7c,five-condition panel,measured,edits plotted,3435.0
+7d,"Five conditions (3,435 edits)",Core-only,background-balanced interaction-edit MAE,0.7521426801075568
+7d,"Five conditions (3,435 edits)","Measured, construct-matched",background-balanced interaction-edit MAE,0.5170993303191669
+7d,"Five conditions (3,435 edits)",Predicted from sequence,background-balanced interaction-edit MAE,0.5725330491934307
+7d,Sox2 mutant + Oct4 (895 edits),Core-only,background-balanced interaction-edit MAE,0.6756032954864619
+7d,Sox2 mutant + Oct4 (895 edits),"Measured, construct-matched",background-balanced interaction-edit MAE,0.4451257389075328
+7d,Sox2 mutant + Oct4 (895 edits),Predicted from sequence,background-balanced interaction-edit MAE,0.4060062979567668
+7d,Sox2_mutant_Oct4,measured - core,97.5% high,-0.1318848540418591
+7d,Sox2_mutant_Oct4,measured - core,97.5% low,-0.3453775319260363
+7d,Sox2_mutant_Oct4,measured - core,MAE difference,-0.2304775565789291
+7d,five_condition,measured - core,97.5% high,-0.1596241276379907
+7d,five_condition,measured - core,97.5% low,-0.3022079714527163
+7d,five_condition,measured - core,MAE difference,-0.2350433497883899
+7e,Sox2 mutant,Core-only,"direction accuracy, |dS|>=0",0.4425566708868391
+7e,Sox2 mutant,Core-only,"direction accuracy, |dS|>=0.05",0.4688281367650584
+7e,Sox2 mutant,Core-only,"direction accuracy, |dS|>=0.1",0.4771624940645685
+7e,Sox2 mutant,Core-only,"direction accuracy, |dS|>=0.2",0.4829354716164561
+7e,Sox2 mutant,Core-only,"direction accuracy, |dS|>=0.3",0.5034174292872724
+7e,Sox2 mutant,Core-only,"direction accuracy, |dS|>=0.5",0.422096333651276
+7e,Sox2 mutant,"Measured, construct-matched","direction accuracy, |dS|>=0",0.7015879654749704
+7e,Sox2 mutant,"Measured, construct-matched","direction accuracy, |dS|>=0.05",0.7374028668634974
+7e,Sox2 mutant,"Measured, construct-matched","direction accuracy, |dS|>=0.1",0.7530149429638338
+7e,Sox2 mutant,"Measured, construct-matched","direction accuracy, |dS|>=0.2",0.7734360471449631
+7e,Sox2 mutant,"Measured, construct-matched","direction accuracy, |dS|>=0.3",0.8176570820866665
+7e,Sox2 mutant,"Measured, construct-matched","direction accuracy, |dS|>=0.5",0.8583737676235546
+7e,Sox2 mutant,Predicted from sequence,"direction accuracy, |dS|>=0",0.6254810494162094
+7e,Sox2 mutant,Predicted from sequence,"direction accuracy, |dS|>=0.05",0.6542698338242613
+7e,Sox2 mutant,Predicted from sequence,"direction accuracy, |dS|>=0.1",0.6662818922639998
+7e,Sox2 mutant,Predicted from sequence,"direction accuracy, |dS|>=0.2",0.6854877678194661
+7e,Sox2 mutant,Predicted from sequence,"direction accuracy, |dS|>=0.3",0.7301694247118684
+7e,Sox2 mutant,Predicted from sequence,"direction accuracy, |dS|>=0.5",0.7230689480723131
+7e,five conditions,Core-only,"direction accuracy, |dS|>=0",0.5151784376829026
+7e,five conditions,Core-only,"direction accuracy, |dS|>=0.05",0.5116130080164478
+7e,five conditions,Core-only,"direction accuracy, |dS|>=0.1",0.5073500882737705
+7e,five conditions,Core-only,"direction accuracy, |dS|>=0.2",0.518798213430013
+7e,five conditions,Core-only,"direction accuracy, |dS|>=0.3",0.5265812819872517
+7e,five conditions,Core-only,"direction accuracy, |dS|>=0.5",0.5436705192183332
+7e,five conditions,"Measured, construct-matched","direction accuracy, |dS|>=0",0.710674828028434
+7e,five conditions,"Measured, construct-matched","direction accuracy, |dS|>=0.05",0.7173720567690437
+7e,five conditions,"Measured, construct-matched","direction accuracy, |dS|>=0.1",0.7295242349643262
+7e,five conditions,"Measured, construct-matched","direction accuracy, |dS|>=0.2",0.7501103948124022
+7e,five conditions,"Measured, construct-matched","direction accuracy, |dS|>=0.3",0.7647459239426283
+7e,five conditions,"Measured, construct-matched","direction accuracy, |dS|>=0.5",0.814175931921474
+7e,five conditions,Predicted from sequence,"direction accuracy, |dS|>=0",0.6604588644804663
+7e,five conditions,Predicted from sequence,"direction accuracy, |dS|>=0.05",0.6662419668190818
+7e,five conditions,Predicted from sequence,"direction accuracy, |dS|>=0.1",0.6721991243208576
+7e,five conditions,Predicted from sequence,"direction accuracy, |dS|>=0.2",0.6840162190900655
+7e,five conditions,Predicted from sequence,"direction accuracy, |dS|>=0.3",0.6938313451780524
+7e,five conditions,Predicted from sequence,"direction accuracy, |dS|>=0.5",0.7319513483646005
+7f,Sox2 mut. / bridge,Core-only,"direction accuracy, edits with |dS|>=0.1",0.4261087065120507
+7f,Sox2 mut. / bridge,"Measured, construct-matched","direction accuracy, edits with |dS|>=0.1",0.7960744239678912
+7f,Sox2 mut. / bridge,Predicted from sequence,"direction accuracy, edits with |dS|>=0.1",0.6812659247109336
+7f,Sox2 mut. / bridge,all,signal edits,439.0
+7f,Sox2 mut. / exclusive_core,Core-only,"direction accuracy, edits with |dS|>=0.1",0.5826757722933998
+7f,Sox2 mut. / exclusive_core,"Measured, construct-matched","direction accuracy, edits with |dS|>=0.1",0.5915386038476022
+7f,Sox2 mut. / exclusive_core,Predicted from sequence,"direction accuracy, edits with |dS|>=0.1",0.4524602954513636
+7f,Sox2 mut. / exclusive_core,all,signal edits,225.0
+7f,five cond. / bridge,Core-only,"direction accuracy, edits with |dS|>=0.1",0.4731145417159398
+7f,five cond. / bridge,"Measured, construct-matched","direction accuracy, edits with |dS|>=0.1",0.743672933605029
+7f,five cond. / bridge,Predicted from sequence,"direction accuracy, edits with |dS|>=0.1",0.6668782735495375
+7f,five cond. / bridge,all,signal edits,2130.0
+7f,five cond. / exclusive_core,Core-only,"direction accuracy, edits with |dS|>=0.1",0.5295681838975451
+7f,five cond. / exclusive_core,"Measured, construct-matched","direction accuracy, edits with |dS|>=0.1",0.6459278116050432
+7f,five cond. / exclusive_core,Predicted from sequence,"direction accuracy, edits with |dS|>=0.1",0.6401905875043933
+7f,five cond. / exclusive_core,all,signal edits,739.0
+7g,"Five conditions (3,435 edits)",matched,95% high (from the paired difference),0.8015620054434671
+7g,"Five conditions (3,435 edits)",matched,95% low (from the paired difference),0.6906700387761562
+7g,"Five conditions (3,435 edits)",matched,direction accuracy among switched edits,0.7466353143957053
+7g,"Five conditions (3,435 edits)",switched,fraction of signal edits whose inferred direction switches,0.3872193436960276
+7g,"Five conditions (3,435 edits)",switched,signal edits,2895.0
+7g,"Five conditions (3,435 edits)",switched,switched edits,1121.0
+7g,Sox2 mutant + Oct4 (895 edits),matched,95% high (from the paired difference),0.8412311096783827
+7g,Sox2 mutant + Oct4 (895 edits),matched,95% low (from the paired difference),0.6408408765976938
+7g,Sox2 mutant + Oct4 (895 edits),matched,direction accuracy among switched edits,0.74354695188982
+7g,Sox2 mutant + Oct4 (895 edits),switched,fraction of signal edits whose inferred direction switches,0.4671641791044776
+7g,Sox2 mutant + Oct4 (895 edits),switched,signal edits,670.0
+7g,Sox2 mutant + Oct4 (895 edits),switched,switched edits,313.0
+7h,"Sox2_mutant_Oct4 Construct, measured",,direction accuracy,0.7530149429638338
+7h,"Sox2_mutant_Oct4 Construct, predicted",,direction accuracy,0.6662818922639998
+7h,Sox2_mutant_Oct4 Core-only,,direction accuracy,0.4771624940645685
+7h,"Sox2_mutant_Oct4 Imported, ProBound",,direction accuracy,0.619260563176425
+7h,"Sox2_mutant_Oct4 Imported, biophysical",,direction accuracy,0.5139855964318231
+7h,"five_condition Construct, measured",,direction accuracy,0.7295242349643262
+7h,"five_condition Construct, predicted",,direction accuracy,0.6721991243208576
+7h,five_condition Core-only,,direction accuracy,0.5073500882737705
+7h,"five_condition Imported, ProBound",,direction accuracy,0.5244128755235845
+7h,"five_condition Imported, biophysical",,direction accuracy,0.4697252753783645

@@ -1,0 +1,30 @@
+panel,metric,group,method,unit,estimate,lower_95,upper_95,denominator
+8a,mutation_by_geometry,R1,total,natural log,1.5085993206510944,1.1814015123031385,1.7742054604661694,4.0
+8a,mutation_by_geometry,R1,monomers,natural log,-0.349134715639614,-0.377219753014637,-0.324063648246419,4.0
+8a,mutation_by_geometry,R1,interaction,natural log,1.857734036290708,1.5233028721575783,2.1247876560873893,4.0
+8a,mutation_by_geometry,R2,total,natural log,1.3929945995568136,1.0032538657972403,1.782735333316387,4.0
+8a,mutation_by_geometry,R2,monomers,natural log,-0.7423767214995483,-0.9503000441970544,-0.4760314405751487,4.0
+8a,mutation_by_geometry,R2,interaction,natural log,2.135371321056362,1.5103025209935093,2.605072049831366,4.0
+8b,edit direction,all four Sox identities,donor_residual,percent,63.1958912705751,60.191809991203606,66.39486379316708,4559.0
+8b,edit direction,all four Sox identities,donor_total,percent,45.7564251659906,40.94397265563793,50.81412198462958,4559.0
+8b,edit direction,all four Sox identities,target_anchored,percent,72.74252571862527,69.10041339973117,76.23534398193415,4559.0
+8b,edit direction,all four Sox identities,anchor_only,percent,69.2865861477066,65.94349178182318,72.65519164643453,4559.0
+8c,compressed / canonical,Sox15Oct4 / A-idealized_omega_values,Coop R1,log ratio,-4.001681784436254,,,4.0
+8c,compressed / canonical,Sox15Oct4 / A-idealized_omega_values,single-probe EMSA,log ratio of reported means,-7.598451183952756,,,
+8c,compressed / canonical,Sox15Oct4 / A-idealized_omega_values,Coop R2,log ratio,-4.795466123547492,,,3.0
+8c,compressed / canonical,Sox18Oct4 / A-idealized_omega_values,Coop R1,log ratio,1.906885533311711,,,3.0
+8c,compressed / canonical,Sox18Oct4 / A-idealized_omega_values,single-probe EMSA,log ratio of reported means,0.6901142534560863,,,
+8c,compressed / canonical,Sox18Oct4 / A-idealized_omega_values,Coop R2,log ratio,-0.4995023599022516,,,1.0
+8c,compressed / canonical,Sox5Oct4 / A-idealized_omega_values,Coop R1,log ratio,0.8890262818126831,,,4.0
+8c,compressed / canonical,Sox5Oct4 / A-idealized_omega_values,single-probe EMSA,log ratio of reported means,0.1793428728331774,,,
+8c,compressed / canonical,Sox5Oct4 / A-idealized_omega_values,Coop R2,log ratio,0.6748719853880703,,,4.0
+8c,compressed / canonical,Sox2K57EOct4 / B-Nanog_omega_values,Coop R1,log ratio,-0.1624176545073228,,,4.0
+8c,compressed / canonical,Sox2K57EOct4 / B-Nanog_omega_values,single-probe EMSA,log ratio of reported means,0.223399426884584,,,
+8c,compressed / canonical,Sox2K57EOct4 / B-Nanog_omega_values,Coop R2,log ratio,-0.4579426751401039,,,4.0
+8c,compressed / canonical,Sox5Oct4 / B-Nanog_omega_values,Coop R1,log ratio,0.8890262818126831,,,4.0
+8c,compressed / canonical,Sox5Oct4 / B-Nanog_omega_values,single-probe EMSA,log ratio of reported means,1.3276077134617006,,,
+8c,compressed / canonical,Sox5Oct4 / B-Nanog_omega_values,Coop R2,log ratio,0.6748719853880703,,,4.0
+8d,ERG-overlap minus matched non-overlap,VCaP / siERG,retention,percentage points,-7.60159136118215,-8.36700663777396,-6.74286207930519,7038.0
+8d,ERG-overlap minus matched non-overlap,VCaP / siERG,GSM2537234,percentage points,-7.54475703324808,-8.542413849462829,-6.39703931616257,7038.0
+8d,ERG-overlap minus matched non-overlap,VCaP / siERG,GSM2537235,percentage points,-7.772094344984371,-8.75733221235461,-6.58440696665517,7038.0
+8d,ERG-overlap minus matched non-overlap,VCaP / siERG,GSM2537236,percentage points,-7.487922705314009,-8.41756667016182,-6.552751648535759,7038.0

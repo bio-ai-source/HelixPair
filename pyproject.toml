@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "helixpair-reader"
+version = "1.0.1"
+description = "Audit single-factor explanations of transcription-factor pair enrichment"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.11"
+dependencies = ["numpy>=1.26", "scipy>=1.13"]
+
+[project.scripts]
+helixpair = "helixpair_reader.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+helixpair_reader = ["examples/*.csv", "examples/*.json"]

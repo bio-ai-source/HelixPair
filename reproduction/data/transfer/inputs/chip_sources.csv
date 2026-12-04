@@ -1,0 +1,7 @@
+gsm,srx,factor,DHT,replicate,genome,q_threshold,rows,url,uncompressed_sha256
+GSM8158513,SRX24015773,HOXB13,1h,1,hg38,1e-05,10768,https://chip-atlas.dbcls.jp/data/hg38/eachData/bed05/SRX24015773.05.bed,4a285187226bf2a3c9b3e83613ea2fa2f68bcf8ff0ba2a4c9506d545ab6eddfc
+GSM8158514,SRX24015774,HOXB13,1h,2,hg38,1e-05,2316,https://chip-atlas.dbcls.jp/data/hg38/eachData/bed05/SRX24015774.05.bed,53729ab6f35fe082110f4beb6cfdddd9ce99e2211bb4af90858ecba416564cec
+GSM8158515,SRX24015775,HOXB13,1h,3,hg38,1e-05,4159,https://chip-atlas.dbcls.jp/data/hg38/eachData/bed05/SRX24015775.05.bed,46ca2cfa552b16b97a25cadcc505d9ede425d60e57e46f490f46059982107726
+GSM717395,SRX059706,ERG,0h,1,hg38,1e-05,14038,https://chip-atlas.dbcls.jp/data/hg38/eachData/bed05/SRX059706.05.bed,9b77c13e731715cc3da689113ec3d15cccf4ba290b0b32c9ffc20afec3e2c78f
+GSM717396,SRX059707,ERG,2h,1,hg38,1e-05,17317,https://chip-atlas.dbcls.jp/data/hg38/eachData/bed05/SRX059707.05.bed,2afe71031bed0e8c36e2a7a247a288ca409ea3c90f11de32cdeb3ad8ac03b991
+GSM717397,SRX059708,ERG,18h,1,hg38,1e-05,27671,https://chip-atlas.dbcls.jp/data/hg38/eachData/bed05/SRX059708.05.bed,71e1a1b6dd496a516b1fc09d0f602d23896ce5b15031d8438c0324411f3e8d5c

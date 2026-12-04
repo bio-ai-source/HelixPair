@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite this version of HelixPair and the original sources of any measurements used."
+type: software
+title: "HelixPair"
+repository-code: "https://github.com/bio-ai-source/HelixPair"
+version: "1.0.1"
+authors:
+  - name: "HelixPair contributors"
+license: MIT

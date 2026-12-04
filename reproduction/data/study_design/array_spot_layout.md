@@ -1,0 +1,5 @@
+# Physical spot-replicate layout of the ETS1–RUNX1 gcPBM array
+
+The printed layout was checked in GSE171734 before evaluating fluorescence endpoints. The data show that wild-type (`wt`) and single-mutant (`m1`, `m2`) probes are physically printed with four technical replicate spots (`r1`–`r4`), whereas double-mutant (`m3`) probes are printed with three technical replicate spots (`r1`–`r3`) per orientation (across all parent-by-orientation records, the respective counts with complete replicate sets are 6,394, 4,014, 4,270 and 4,416).
+
+Accordingly, eligible complete families require all 30 physically printed spots across both orientations (four per class for `wt`, `m1` and `m2`, and three for `m3`) with finite positive intensities across all four chambers. Primary factorial contrasts use the shared first three spots (`r1`–`r3`) in every probe class, and a sensitivity check evaluates all printed spots. Because out-of-family sequence predictions use only `wt` and single-mutant probes (each printed four times per orientation), the disjoint `r1`/`r2` training versus `r3`/`r4` evaluation spot split applies directly without imputing any `m3` spot.

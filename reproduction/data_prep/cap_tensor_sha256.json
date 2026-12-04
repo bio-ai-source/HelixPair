@@ -1,0 +1,102 @@
+{
+  "left_anchor_offsets": {
+    "shape": [
+      8960,
+      5,
+      9,
+      24
+    ],
+    "dtype": "float32",
+    "sha256": "d5a66015cdde175e9df2164d9052ef6a603c728902778b1d8cc3f03a793753c2"
+  },
+  "left_family_id": {
+    "shape": [
+      8960
+    ],
+    "dtype": "int64",
+    "sha256": "6fe870c01a4b5eb26d223c48e4deaff58203d1bf63bb50731014d1e0a5c26132"
+  },
+  "left_subfamily_id": {
+    "shape": [
+      8960
+    ],
+    "dtype": "int64",
+    "sha256": "6fe870c01a4b5eb26d223c48e4deaff58203d1bf63bb50731014d1e0a5c26132"
+  },
+  "left_paralog_id": {
+    "shape": [
+      8960
+    ],
+    "dtype": "int64",
+    "sha256": "1948d20fcc61caeb546f96c2a62fb3b0e677f22ddc3202959648ddad126c06fd"
+  },
+  "left_tf_id": {
+    "shape": [
+      8960
+    ],
+    "dtype": "int64",
+    "sha256": "1948d20fcc61caeb546f96c2a62fb3b0e677f22ddc3202959648ddad126c06fd"
+  },
+  "right_anchor_offsets": {
+    "shape": [
+      8960,
+      5,
+      9,
+      24
+    ],
+    "dtype": "float32",
+    "sha256": "ef551fa000db374ea5109f7610eabd913279e96f55c6e2ff94ebe6d2e92f068d"
+  },
+  "right_family_id": {
+    "shape": [
+      8960
+    ],
+    "dtype": "int64",
+    "sha256": "13ccf591ff440e143956b23ffd45bd3165d9c07b1edfd9f261c1570b5bf6f3d1"
+  },
+  "right_subfamily_id": {
+    "shape": [
+      8960
+    ],
+    "dtype": "int64",
+    "sha256": "13ccf591ff440e143956b23ffd45bd3165d9c07b1edfd9f261c1570b5bf6f3d1"
+  },
+  "right_paralog_id": {
+    "shape": [
+      8960
+    ],
+    "dtype": "int64",
+    "sha256": "3cbf1d27bea0bfea6b06d7c30941779f1dc64c1e89b1df14a3f62fd594376d3c"
+  },
+  "right_tf_id": {
+    "shape": [
+      8960
+    ],
+    "dtype": "int64",
+    "sha256": "3cbf1d27bea0bfea6b06d7c30941779f1dc64c1e89b1df14a3f62fd594376d3c"
+  },
+  "labels": {
+    "shape": [
+      8960
+    ],
+    "dtype": "float32",
+    "sha256": "48828b62d9c10c237c7b7939928006b62b54ecc65222db9a7bf901e4211b27cc"
+  },
+  "interface_tensor": {
+    "shape": [
+      8960,
+      13,
+      96
+    ],
+    "dtype": "float32",
+    "sha256": "4ca730e2e3a6b947dc98b6619cede661d8f9ce593bfe809320c01c67b73f8929"
+  },
+  "geometry_features": {
+    "shape": [
+      8960,
+      19
+    ],
+    "dtype": "float32",
+    "sha256": "15de7c2646ae4f6302850f17bfef00d6c11da467e79ad1975d889c3b1dc4780d"
+  }
+}

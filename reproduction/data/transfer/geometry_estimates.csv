@@ -1,0 +1,11 @@
+cohort,mismatches,endpoint,pairs,chroms,adequate,preferred,other,difference,lower,upper
+control_hg19,0,ERG_hg19,0,0,False,,,,,
+control_hg19,0,retention,0,0,False,,,,,
+control_hg19,1,ERG_hg19,3,2,False,1.0,0.3333333333333333,0.6666666666666667,,
+control_hg19,1,retention,3,2,False,0.8888888888888888,0.7777777777777777,0.11111111111111116,,
+independent_DHT,0,ERG_2h,0,0,False,,,,,
+independent_DHT,0,ERG_0h,0,0,False,,,,,
+independent_DHT,0,ERG_18h,0,0,False,,,,,
+independent_DHT,1,ERG_2h,0,0,False,,,,,
+independent_DHT,1,ERG_0h,0,0,False,,,,,
+independent_DHT,1,ERG_18h,0,0,False,,,,,

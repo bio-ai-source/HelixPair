@@ -1,0 +1,16 @@
+{
+  "spec": {
+    "num_families": 2048,
+    "num_subfamilies": 2048,
+    "num_paralogs": 2048,
+    "num_tfs": 4096,
+    "embedding_dim": 32,
+    "sequence_channels": 9,
+    "monomer_hidden_dim": 64,
+    "use_hierarchy_embedding": true,
+    "use_shared_tf_embedding": false,
+    "use_anchor_refinement": true
+  },
+  "offset": 0.01339572775953097,
+  "seed": 11
+}

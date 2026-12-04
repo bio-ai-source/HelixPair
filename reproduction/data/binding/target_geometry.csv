@@ -1,0 +1,4 @@
+pair,orientation,gap,word_A,word_B,lambda_weight,selected_with_geometry,selected_n,input_with_geometry,input_n,fisher_two_sided_p
+HOXC10::ERG,TH,1,ACTTCC,TTTCCG,0.01619,3,128,0,128,0.24705882352941183
+HOXC11::ERG,HH,-2,CGGAAA,CTTCCG,0.07465,0,128,0,128,1.0
+PROP1::GATA4,HH,2,TAATTA,TTATCC,0.08005,11,128,0,128,0.0007805032467211958

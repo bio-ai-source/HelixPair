@@ -1,0 +1,492 @@
+panel,series,unit,x,value,numerator,denominator,lower95,upper95,historical_only
+a,Fixed reference,TF pairs,,0.24736842105263157,47.0,190.0,,,
+a,Training-gated bank,TF pairs,,0.7263157894736842,138.0,190.0,,,
+b,Retained,TF pairs,,0.6086956521739131,84.0,138.0,,,
+b,None retained,TF pairs,,0.15942028985507245,22.0,138.0,,,
+b,Two-end data missing,TF pairs,,0.2318840579710145,32.0,138.0,,,
+c,"null, count supported",simulated TF pairs,,0.015625,3.0,192.0,0.0053278933878681,0.0449242793642998,
+c,"coupled, supported and correctly selected",simulated TF pairs,,0.546875,35.0,64.0,0.4257359722005412,0.6627055221938833,
+c,"all planted pairs, correct location",simulated TF pairs,,0.1666666666666666,35.0,210.0,0.1223469963355532,0.2229623708373022,
+c,"exclusion, count supported",simulated TF pairs,,0.4368421052631579,83.0,190.0,0.3682589449522397,0.5079285324531986,
+d,Training-gated bank,ATF3_ERG,1.0,-5.69589378455599,,,,,False
+d,Primary bank,ATF3_ERG,1.0,-5.69589378455599,,,,,False
+d,Training-gated bank,THRB_ETV4,2.0,-5.58721409258871,,,,,False
+d,Primary bank,THRB_ETV4,2.0,-5.58721409258871,,,,,False
+d,Training-gated bank,THRB_FLI1,3.0,-5.1037835999934265,,,,,False
+d,Primary bank,THRB_FLI1,3.0,-5.1037835999934265,,,,,False
+d,Training-gated bank,HOXC11_IRF7,4.0,-5.061994687573825,,,,,False
+d,Primary bank,HOXC11_IRF7,4.0,-5.061994687573825,,,,,False
+d,Training-gated bank,HOXA10_IRF7,5.0,-4.680062261320932,,,,,False
+d,Primary bank,HOXA10_IRF7,5.0,-4.680062261320932,,,,,False
+d,Training-gated bank,HOXC11_FOXD2,6.0,-4.492953421002897,,,,,False
+d,Primary bank,HOXC11_FOXD2,6.0,-4.492953421002897,,,,,False
+d,Training-gated bank,NEUROG2_MAFF,7.0,-4.413947790197596,,,,,False
+d,Primary bank,NEUROG2_MAFF,7.0,-4.413947790197596,,,,,False
+d,Training-gated bank,VSX1_TBX20,8.0,-4.405098690923991,,,,,False
+d,Primary bank,VSX1_TBX20,8.0,-4.405098690923991,,,,,False
+d,Training-gated bank,MLX_RUNX2,9.0,-3.894104884723689,,,,,False
+d,Primary bank,MLX_RUNX2,9.0,-3.894104884723689,,,,,False
+d,Training-gated bank,ELF4_RFX3,10.0,-3.8605345325890585,,,,,False
+d,Primary bank,ELF4_RFX3,10.0,-3.8605345325890585,,,,,False
+d,Training-gated bank,TFE3_ERG,11.0,-3.692584436853148,,,,,False
+d,Primary bank,TFE3_ERG,11.0,-3.692584436853148,,,,,False
+d,Training-gated bank,POU3F2_BACH2,12.0,-3.691724386911548,,,,,False
+d,Primary bank,POU3F2_BACH2,12.0,-3.691724386911548,,,,,False
+d,Training-gated bank,DLX2_MYBL2,13.0,-3.671815943627986,,,,,False
+d,Primary bank,DLX2_MYBL2,13.0,-3.671815943627986,,,,,False
+d,Training-gated bank,POU1F1_FOXD2,14.0,-3.6628013029304323,,,,,False
+d,Primary bank,POU1F1_FOXD2,14.0,-3.662801302930432,,,,,False
+d,Training-gated bank,THRB_TBX20,15.0,-3.623596334583289,,,,,False
+d,Primary bank,THRB_TBX20,15.0,-3.623596334583289,,,,,False
+d,Training-gated bank,FEV_TBX20,16.0,-3.5883975257360166,,,,,False
+d,Primary bank,FEV_TBX20,16.0,-3.588397525736017,,,,,False
+d,Training-gated bank,CEBPE_ONECUT1,17.0,-3.561367872361001,,,,,False
+d,Primary bank,CEBPE_ONECUT1,17.0,-3.561367872361001,,,,,False
+d,Training-gated bank,USF2_ERG,18.0,-3.5502283602606575,,,,,False
+d,Primary bank,USF2_ERG,18.0,-3.550228360260657,,,,,False
+d,Training-gated bank,DLX2_FLI1,19.0,-3.5355320982806173,,,,,False
+d,Primary bank,DLX2_FLI1,19.0,-3.5355320982806173,,,,,False
+d,Training-gated bank,PTF1A_FLI1,20.0,-3.506291616156599,,,,,False
+d,Primary bank,PTF1A_FLI1,20.0,-3.506291616156599,,,,,False
+d,Training-gated bank,HOXA10_ETV5,21.0,-3.4906213270628528,,,,,False
+d,Primary bank,HOXA10_ETV5,21.0,-3.4906213270628528,,,,,False
+d,Training-gated bank,POU4F1_MAFF,22.0,-3.438775226209858,,,,,False
+d,Primary bank,POU4F1_MAFF,22.0,-3.4387752262098576,,,,,False
+d,Training-gated bank,SPIB_RUNX2,23.0,-3.3911066888015675,,,,,False
+d,Primary bank,SPIB_RUNX2,23.0,-3.3911066888015675,,,,,False
+d,Training-gated bank,NFE2_FLI1,24.0,-3.356156861462269,,,,,False
+d,Primary bank,NFE2_FLI1,24.0,-3.356156861462269,,,,,False
+d,Training-gated bank,HOXC11_ETV5,25.0,-3.3436831599716728,,,,,False
+d,Primary bank,HOXC11_ETV5,25.0,-3.3436831599716728,,,,,False
+d,Training-gated bank,ETV2_ATF7,26.0,-3.213702166863688,,,,,False
+d,Primary bank,ETV2_ATF7,26.0,-3.213702166863688,,,,,False
+d,Training-gated bank,PAX1_GABPA,27.0,-3.209944249633394,,,,,False
+d,Primary bank,PAX1_GABPA,27.0,-3.209944249633394,,,,,False
+d,Training-gated bank,NFATC2_ONECUT1,28.0,-3.203038113131603,,,,,False
+d,Primary bank,NFATC2_ONECUT1,28.0,-3.203038113131603,,,,,False
+d,Training-gated bank,ELF2_USF1,29.0,-3.1901816266758924,,,,,False
+d,Primary bank,ELF2_USF1,29.0,-3.1901816266758924,,,,,False
+d,Training-gated bank,RFX5_ONECUT1,30.0,-3.1589558299013274,,,,,False
+d,Primary bank,RFX5_ONECUT1,30.0,-3.1589558299013274,,,,,False
+d,Training-gated bank,HOXA10_ETV4,31.0,-3.1564995255128565,,,,,False
+d,Primary bank,HOXA10_ETV4,31.0,-3.1564995255128565,,,,,False
+d,Training-gated bank,TFAP4_CUX2,32.0,-3.129393771267116,,,,,False
+d,Primary bank,TFAP4_CUX2,32.0,-3.129393771267116,,,,,False
+d,Training-gated bank,MAFA_BACH2,33.0,-3.0968639705346486,,,,,False
+d,Primary bank,MAFA_BACH2,33.0,-3.096863970534649,,,,,False
+d,Training-gated bank,TGIF2_RFX3,34.0,-3.0900408286382834,,,,,False
+d,Primary bank,TGIF2_RFX3,34.0,-3.0900408286382834,,,,,False
+d,Training-gated bank,ETV4_IRF7,35.0,-3.0585626121774028,,,,,False
+d,Primary bank,ETV4_IRF7,35.0,-3.0585626121774028,,,,,False
+d,Training-gated bank,ETV2_BACH2,36.0,-2.929721686570369,,,,,False
+d,Primary bank,ETV2_BACH2,36.0,-2.929721686570369,,,,,False
+d,Training-gated bank,ATOH1_RFX3,37.0,-2.901759542230734,,,,,False
+d,Primary bank,ATOH1_RFX3,37.0,-2.901759542230734,,,,,False
+d,Training-gated bank,PAX7_GABPA,38.0,-2.8995416363196624,,,,,False
+d,Primary bank,PAX7_GABPA,38.0,-2.8995416363196624,,,,,False
+d,Training-gated bank,ATF3_RUNX2,39.0,-2.8927003843462167,,,,,False
+d,Primary bank,ATF3_RUNX2,39.0,-2.8927003843462167,,,,,False
+d,Training-gated bank,PROP1_CUX2,40.0,-1.3778737839054096,,,,,False
+d,Primary bank,PROP1_CUX2,40.0,-2.8563058955618628,,,,,False
+d,Training-gated bank,ETV4_HSF1,41.0,-2.7514629548880354,,,,,False
+d,Primary bank,ETV4_HSF1,41.0,-2.7514629548880354,,,,,False
+d,Training-gated bank,ATOH1_TEF,42.0,-2.7471001052189763,,,,,False
+d,Primary bank,ATOH1_TEF,42.0,-2.7471001052189763,,,,,False
+d,Training-gated bank,POU4F1_ONECUT1,43.0,-2.669807835835313,,,,,False
+d,Primary bank,POU4F1_ONECUT1,43.0,-2.669807835835313,,,,,False
+d,Training-gated bank,ELF4_LMX1B,44.0,-2.5657672783572716,,,,,False
+d,Primary bank,ELF4_LMX1B,44.0,-2.565767278357272,,,,,False
+d,Training-gated bank,EGR1_ETV4,45.0,-2.5656299008933425,,,,,False
+d,Primary bank,EGR1_ETV4,45.0,-2.5656299008933425,,,,,False
+d,Training-gated bank,HOXC11_ELF1,46.0,-2.487709433685473,,,,,False
+d,Primary bank,HOXC11_ELF1,46.0,-2.487709433685473,,,,,False
+d,Training-gated bank,CLOCK_TBX6,47.0,-2.4853563899415967,,,,,False
+d,Primary bank,CLOCK_TBX6,47.0,-2.4853563899415967,,,,,False
+d,Training-gated bank,ELF4_TBX20,48.0,-0.24427159391079528,,,,,False
+d,Primary bank,ELF4_TBX20,48.0,-2.4570395069118347,,,,,False
+d,Training-gated bank,POU4F1_FLI1,49.0,-2.4262014718124894,,,,,False
+d,Primary bank,POU4F1_FLI1,49.0,-2.4262014718124894,,,,,False
+d,Training-gated bank,MAFG_FLI1,50.0,-2.3787622043652865,,,,,False
+d,Primary bank,MAFG_FLI1,50.0,-2.3787622043652865,,,,,False
+d,Training-gated bank,HSF1_ONECUT1,51.0,-2.365852368708352,,,,,False
+d,Primary bank,HSF1_ONECUT1,51.0,-2.365852368708352,,,,,False
+d,Training-gated bank,FOXD2_BACH2,52.0,-2.3591195168365293,,,,,False
+d,Primary bank,FOXD2_BACH2,52.0,-2.3591195168365293,,,,,False
+d,Training-gated bank,TGIF2_PAX2,53.0,-2.3050003790314424,,,,,False
+d,Primary bank,TGIF2_PAX2,53.0,-2.3050003790314424,,,,,False
+d,Training-gated bank,MIXL1_PAX2,54.0,-2.294819840366392,,,,,False
+d,Primary bank,MIXL1_PAX2,54.0,-2.294819840366392,,,,,False
+d,Training-gated bank,MEIS2_BACH2,55.0,-2.2759829325242267,,,,,False
+d,Primary bank,MEIS2_BACH2,55.0,-2.2759829325242267,,,,,False
+d,Training-gated bank,CEBPB_ERG,56.0,-2.267609874756771,,,,,False
+d,Primary bank,CEBPB_ERG,56.0,-2.267609874756771,,,,,False
+d,Training-gated bank,MLX_CUX2,57.0,-2.2640808247373796,,,,,False
+d,Primary bank,MLX_CUX2,57.0,-2.26408082473738,,,,,False
+d,Training-gated bank,TFAP4_ERG,58.0,-2.2560269491905305,,,,,False
+d,Primary bank,TFAP4_ERG,58.0,-2.2560269491905305,,,,,False
+d,Training-gated bank,NFATC2_ATF7,59.0,-2.2434649111178593,,,,,False
+d,Primary bank,NFATC2_ATF7,59.0,-2.2434649111178597,,,,,False
+d,Training-gated bank,CEBPE_MYBL2,60.0,-2.2260214927848314,,,,,False
+d,Primary bank,CEBPE_MYBL2,60.0,-2.2260214927848314,,,,,False
+d,Training-gated bank,VSX1_FLI1,61.0,-2.1835724007314234,,,,,False
+d,Primary bank,VSX1_FLI1,61.0,-2.1835724007314234,,,,,False
+d,Training-gated bank,DLX2_ETV4,62.0,-2.1816438224995593,,,,,False
+d,Primary bank,DLX2_ETV4,62.0,-2.18164382249956,,,,,False
+d,Training-gated bank,LMX1B_ETV5,63.0,-2.1793369877545943,,,,,False
+d,Primary bank,LMX1B_ETV5,63.0,-2.179336987754594,,,,,False
+d,Training-gated bank,FOXB1_TBX6,64.0,-2.130206700218392,,,,,False
+d,Primary bank,FOXB1_TBX6,64.0,-2.130206700218392,,,,,False
+d,Training-gated bank,TFAP4_ETV1,65.0,-2.1070298929312306,,,,,False
+d,Primary bank,TFAP4_ETV1,65.0,-2.1070298929312306,,,,,False
+d,Training-gated bank,RFX2_RUNX2,66.0,0.014333526801248109,,,,,True
+d,Primary bank,RFX2_RUNX2,66.0,-2.054648953400521,,,,,True
+d,Training-gated bank,MIXL1_IRF7,67.0,-2.0512068459169077,,,,,False
+d,Primary bank,MIXL1_IRF7,67.0,-2.051206845916908,,,,,False
+d,Training-gated bank,LMX1B_ERG,68.0,-2.0397117915270107,,,,,False
+d,Primary bank,LMX1B_ERG,68.0,-2.0397117915270107,,,,,False
+d,Training-gated bank,PITX1_FLI1,69.0,-2.0238944201192575,,,,,False
+d,Primary bank,PITX1_FLI1,69.0,-2.023894420119257,,,,,False
+d,Training-gated bank,T_ATF7,70.0,-2.008320986234128,,,,,False
+d,Primary bank,T_ATF7,70.0,-2.008320986234128,,,,,False
+d,Training-gated bank,HSF4_ONECUT1,71.0,-1.988020039352087,,,,,False
+d,Primary bank,HSF4_ONECUT1,71.0,-1.988020039352087,,,,,False
+d,Training-gated bank,NFATC1_ONECUT1,72.0,-1.9830504810024618,,,,,False
+d,Primary bank,NFATC1_ONECUT1,72.0,-1.9830504810024616,,,,,False
+d,Training-gated bank,POU4F1_ETV4,73.0,-1.972905109489657,,,,,False
+d,Primary bank,POU4F1_ETV4,73.0,-1.972905109489657,,,,,False
+d,Training-gated bank,BACH2_FLI1,74.0,-1.9403633787481265,,,,,False
+d,Primary bank,BACH2_FLI1,74.0,-1.9403633787481265,,,,,False
+d,Training-gated bank,POU4F3_ONECUT1,75.0,-1.9178721116885826,,,,,False
+d,Primary bank,POU4F3_ONECUT1,75.0,-1.9178721116885824,,,,,False
+d,Training-gated bank,SPIB_HSF1,76.0,-1.8964979920331424,,,,,False
+d,Primary bank,SPIB_HSF1,76.0,-1.8964979920331428,,,,,False
+d,Training-gated bank,ETV1_HSF1,77.0,-1.8952125969288778,,,,,False
+d,Primary bank,ETV1_HSF1,77.0,-1.8952125969288776,,,,,False
+d,Training-gated bank,PAX7_FOXD2,78.0,-1.885716459794673,,,,,False
+d,Primary bank,PAX7_FOXD2,78.0,-1.885716459794673,,,,,False
+d,Training-gated bank,NEUROG2_GABPA,79.0,-1.8670575499790125,,,,,False
+d,Primary bank,NEUROG2_GABPA,79.0,-1.8670575499790123,,,,,False
+d,Training-gated bank,POU1F1_ETV4,80.0,-1.8638678628341983,,,,,False
+d,Primary bank,POU1F1_ETV4,80.0,-1.8638678628341985,,,,,False
+d,Training-gated bank,TFAP2B_ERG,81.0,-1.1527190363028925,,,,,False
+d,Primary bank,TFAP2B_ERG,81.0,-1.837229918199713,,,,,False
+d,Training-gated bank,MAFA_POU3F2,82.0,-1.6629493526352916,,,,,False
+d,Primary bank,MAFA_POU3F2,82.0,-1.6629493526352916,,,,,False
+d,Training-gated bank,ETV5_TBX6,83.0,-1.6623082235923086,,,,,False
+d,Primary bank,ETV5_TBX6,83.0,-1.6623082235923088,,,,,False
+d,Training-gated bank,MLX_GABPA,84.0,-1.6110768321581368,,,,,False
+d,Primary bank,MLX_GABPA,84.0,-1.6110768321581368,,,,,False
+d,Training-gated bank,FLI1_BACH2,85.0,-1.0638783473368671,,,,,False
+d,Primary bank,FLI1_BACH2,85.0,-1.5805857549867626,,,,,False
+d,Training-gated bank,MLX_ETV4,86.0,-1.5618426491480975,,,,,False
+d,Primary bank,MLX_ETV4,86.0,-1.5618426491480977,,,,,False
+d,Training-gated bank,POU4F1_ERG,87.0,-1.5406216614629287,,,,,False
+d,Primary bank,POU4F1_ERG,87.0,-1.540621661462929,,,,,False
+d,Training-gated bank,PROP1_IRF7,88.0,-1.5278745986682343,,,,,False
+d,Primary bank,PROP1_IRF7,88.0,-1.5278745986682345,,,,,False
+d,Training-gated bank,LMX1B_PAX2,89.0,-1.3622706317065654,,,,,False
+d,Primary bank,LMX1B_PAX2,89.0,-1.3622706317065654,,,,,False
+d,Training-gated bank,DLX2_TFAP2B,90.0,-1.3148995216154873,,,,,False
+d,Primary bank,DLX2_TFAP2B,90.0,-1.3148995216154873,,,,,False
+d,Training-gated bank,NFATC3_VSX2,91.0,-1.2721246314817027,,,,,False
+d,Primary bank,NFATC3_VSX2,91.0,-1.2721246314817027,,,,,False
+d,Training-gated bank,FOXI1_ONECUT1,92.0,-1.2182656575855129,,,,,False
+d,Primary bank,FOXI1_ONECUT1,92.0,-1.2182656575855129,,,,,False
+d,Training-gated bank,ISX_FLI1,93.0,-1.1411692254864239,,,,,False
+d,Primary bank,ISX_FLI1,93.0,-1.141169225486424,,,,,False
+d,Training-gated bank,TGIF2_BACH2,94.0,-1.134504814357378,,,,,False
+d,Primary bank,TGIF2_BACH2,94.0,-1.134504814357378,,,,,False
+d,Training-gated bank,TFAP2B_IRF7,95.0,-1.1130033941632598,,,,,False
+d,Primary bank,TFAP2B_IRF7,95.0,-1.1130033941632598,,,,,False
+d,Training-gated bank,RFX5_FLI1,96.0,-1.0362476734442663,,,,,False
+d,Primary bank,RFX5_FLI1,96.0,-1.0362476734442665,,,,,False
+d,Training-gated bank,MLX_NFATC1,97.0,-1.029232704832696,,,,,False
+d,Primary bank,MLX_NFATC1,97.0,-1.029232704832696,,,,,False
+d,Training-gated bank,FOXI1_BACH2,98.0,-0.9286752587147125,,,,,False
+d,Primary bank,FOXI1_BACH2,98.0,-0.928675258714712,,,,,False
+d,Training-gated bank,CLOCK_RFX3,99.0,-0.9189008870290508,,,,,False
+d,Primary bank,CLOCK_RFX3,99.0,-0.9189008870290508,,,,,False
+d,Training-gated bank,MLX_ETV1,100.0,-0.9153379555043968,,,,,False
+d,Primary bank,MLX_ETV1,100.0,-0.9153379555043966,,,,,False
+d,Training-gated bank,MEIS2_FLI1,101.0,-0.9024456129719262,,,,,False
+d,Primary bank,MEIS2_FLI1,101.0,-0.9024456129719262,,,,,False
+d,Training-gated bank,VSX1_NFATC1,102.0,-0.8280080587285714,,,,,False
+d,Primary bank,VSX1_NFATC1,102.0,-0.8280080587285714,,,,,False
+d,Training-gated bank,TFAP4_ONECUT1,103.0,-0.8035361554793531,,,,,False
+d,Primary bank,TFAP4_ONECUT1,103.0,-0.803536155479353,,,,,False
+d,Training-gated bank,HOXC11_GABPA,104.0,-0.7960938982726306,,,,,False
+d,Primary bank,HOXC11_GABPA,104.0,-0.7960938982726306,,,,,False
+d,Training-gated bank,EGR1_TBX6,105.0,-0.5045368310982363,,,,,False
+d,Primary bank,EGR1_TBX6,105.0,-0.7400161892057531,,,,,False
+d,Training-gated bank,NFATC3_HSF1,106.0,-0.7349765729747633,,,,,False
+d,Primary bank,NFATC3_HSF1,106.0,-0.7349765729747633,,,,,False
+d,Training-gated bank,POU4F3_FLI1,107.0,-0.6554528230502423,,,,,False
+d,Primary bank,POU4F3_FLI1,107.0,-0.6554528230502423,,,,,False
+d,Training-gated bank,ATOH1_RUNX2,108.0,-0.0007367527078322444,,,,,False
+d,Primary bank,ATOH1_RUNX2,108.0,-0.6427270527353611,,,,,False
+d,Training-gated bank,NFATC4_ATF7,109.0,-0.5933539667038847,,,,,False
+d,Primary bank,NFATC4_ATF7,109.0,-0.6379468849401593,,,,,False
+d,Training-gated bank,MAFG_IRF7,110.0,-0.6254683515483133,,,,,False
+d,Primary bank,MAFG_IRF7,110.0,-0.6254683515483133,,,,,False
+d,Training-gated bank,SPIB_TBX6,111.0,-0.6253959942016907,,,,,False
+d,Primary bank,SPIB_TBX6,111.0,-0.6253959942016907,,,,,False
+d,Training-gated bank,ETV4_TBX20,112.0,-0.5911401704859027,,,,,False
+d,Primary bank,ETV4_TBX20,112.0,-0.5911401704859027,,,,,False
+d,Training-gated bank,ELF2_RFX3,113.0,-0.5785584989117053,,,,,False
+d,Primary bank,ELF2_RFX3,113.0,-0.5785584989117053,,,,,False
+d,Training-gated bank,ELF2_TBX6,114.0,-0.5517080997084968,,,,,False
+d,Primary bank,ELF2_TBX6,114.0,-0.5517080997084969,,,,,False
+d,Training-gated bank,ETV4_ISX,115.0,-0.5046135484141346,,,,,False
+d,Primary bank,ETV4_ISX,115.0,-0.5046135484141346,,,,,False
+d,Training-gated bank,MAFG_RFX3,116.0,-0.4516725492812197,,,,,False
+d,Primary bank,MAFG_RFX3,116.0,-0.4709472993734829,,,,,False
+d,Training-gated bank,TFAP4_NFATC1,117.0,-0.4587253038664689,,,,,False
+d,Primary bank,TFAP4_NFATC1,117.0,-0.4587253038664691,,,,,False
+d,Training-gated bank,TFAP2B_TBX6,118.0,-0.45417527565414995,,,,,False
+d,Primary bank,TFAP2B_TBX6,118.0,-0.4541752756541499,,,,,False
+d,Training-gated bank,FLI1_ATF7,119.0,-0.43865968470005257,,,,,False
+d,Primary bank,FLI1_ATF7,119.0,-0.4386596847000525,,,,,False
+d,Training-gated bank,HOXB13_RFX3,120.0,-0.4242591730822448,,,,,False
+d,Primary bank,HOXB13_RFX3,120.0,-0.4242591730822448,,,,,False
+d,Training-gated bank,MAFF_VSX2,121.0,-0.4213629848221113,,,,,False
+d,Primary bank,MAFF_VSX2,121.0,-0.4213629848221113,,,,,False
+d,Training-gated bank,ARX_BACH2,122.0,-0.41290426437708716,,,,,False
+d,Primary bank,ARX_BACH2,122.0,-0.4129042643770871,,,,,False
+d,Training-gated bank,NFATC3_BACH2,123.0,-0.26251329905047505,,,,,False
+d,Primary bank,NFATC3_BACH2,123.0,-0.4024676362664285,,,,,False
+d,Training-gated bank,FLI1_ONECUT1,124.0,-0.38961858996951015,,,,,False
+d,Primary bank,FLI1_ONECUT1,124.0,-0.3896185899695101,,,,,False
+d,Training-gated bank,ETV2_TBX6,125.0,-0.3805553907802215,,,,,False
+d,Primary bank,ETV2_TBX6,125.0,-0.3805553907802216,,,,,False
+d,Training-gated bank,HSF2_FLI1,126.0,-0.36940977109720075,,,,,False
+d,Primary bank,HSF2_FLI1,126.0,-0.3694097710972007,,,,,False
+d,Training-gated bank,MAFF_GABPA,127.0,-0.33573122639958863,,,,,False
+d,Primary bank,MAFF_GABPA,127.0,-0.3357312263995886,,,,,False
+d,Training-gated bank,TFAP2B_FOXD2,128.0,-0.3329345372070644,,,,,False
+d,Primary bank,TFAP2B_FOXD2,128.0,-0.3329345372070643,,,,,False
+d,Training-gated bank,ATOH1_IRF7,129.0,-0.26947018364236697,,,,,False
+d,Primary bank,ATOH1_IRF7,129.0,-0.2694701836423669,,,,,False
+d,Training-gated bank,FEV_BACH2,130.0,-0.17951584651549346,,,,,False
+d,Primary bank,FEV_BACH2,130.0,-0.1795158465154934,,,,,False
+d,Training-gated bank,ETV1_TBX20,131.0,-0.17326849930728627,,,,,False
+d,Primary bank,ETV1_TBX20,131.0,-0.1732684993072862,,,,,False
+d,Training-gated bank,ELF1_TBX6,132.0,-0.17059500137272268,,,,,False
+d,Primary bank,ELF1_TBX6,132.0,-0.1705950013727226,,,,,False
+d,Training-gated bank,FOXB1_CUX2,133.0,-0.13161192952482098,,,,,False
+d,Primary bank,FOXB1_CUX2,133.0,-0.1316119295248209,,,,,False
+d,Training-gated bank,TFAP2B_BACH2,134.0,0.4164641939160698,,,,,True
+d,Primary bank,TFAP2B_BACH2,134.0,-0.1068383584633205,,,,,True
+d,Training-gated bank,SOX7_HSF1,135.0,-0.09392493041987926,,,,,False
+d,Primary bank,SOX7_HSF1,135.0,-0.0939249304198788,,,,,False
+d,Training-gated bank,VSX2_IRF7,136.0,-0.078106324113599,,,,,False
+d,Primary bank,VSX2_IRF7,136.0,-0.0781063241135989,,,,,False
+d,Training-gated bank,MLX_ONECUT1,137.0,-0.06828512633518802,,,,,False
+d,Primary bank,MLX_ONECUT1,137.0,-0.068285126335188,,,,,False
+d,Training-gated bank,HOXA10_ERG,138.0,-0.013385639641433134,,,,,False
+d,Primary bank,HOXA10_ERG,138.0,-0.0133856396414333,,,,,False
+d,Training-gated bank,SPIB_FLI1,139.0,-0.01229870328594207,,,,,False
+d,Primary bank,SPIB_FLI1,139.0,-0.012298703285942,,,,,False
+d,Training-gated bank,MLX_FOXD2,140.0,-0.002710366074535231,,,,,False
+d,Primary bank,MLX_FOXD2,140.0,-0.0027103660745352,,,,,False
+d,Training-gated bank,ATOH1_ONECUT1,141.0,0.01202359468434444,,,,,False
+d,Primary bank,ATOH1_ONECUT1,141.0,0.0120235946843444,,,,,False
+d,Training-gated bank,PAX7_TBX6,142.0,0.026038284329820402,,,,,False
+d,Primary bank,PAX7_TBX6,142.0,0.0260382843298204,,,,,False
+d,Training-gated bank,HOXA10_FLI1,143.0,0.029542944833468532,,,,,False
+d,Primary bank,HOXA10_FLI1,143.0,0.0295429448334685,,,,,False
+d,Training-gated bank,ATF6B_ERG,144.0,0.050877808843952016,,,,,False
+d,Primary bank,ATF6B_ERG,144.0,0.0327747190452417,,,,,False
+d,Training-gated bank,FEV_ATF7,145.0,0.05535911220866402,,,,,False
+d,Primary bank,FEV_ATF7,145.0,0.055359112208664,,,,,False
+d,Training-gated bank,POU3F2_TBX6,146.0,0.0666764649150068,,,,,False
+d,Primary bank,POU3F2_TBX6,146.0,0.0666764649150068,,,,,False
+d,Training-gated bank,ATOH1_ISX,147.0,0.12028360647268083,,,,,False
+d,Primary bank,ATOH1_ISX,147.0,0.0764375554820962,,,,,False
+d,Training-gated bank,MLX_RFX5,148.0,0.10913576289032023,,,,,False
+d,Primary bank,MLX_RFX5,148.0,0.1091357628903202,,,,,False
+d,Training-gated bank,T_ERG,149.0,0.1313524120779681,,,,,False
+d,Primary bank,T_ERG,149.0,0.1313524120779681,,,,,False
+d,Training-gated bank,ETV5_ONECUT1,150.0,0.1626306658473078,,,,,False
+d,Primary bank,ETV5_ONECUT1,150.0,0.1626306658473078,,,,,False
+d,Training-gated bank,FOXB1_RUNX2,151.0,0.17402993736401817,,,,,False
+d,Primary bank,FOXB1_RUNX2,151.0,0.1740299373640181,,,,,False
+d,Training-gated bank,ERG_BACH2,152.0,0.17732727360180434,,,,,False
+d,Primary bank,ERG_BACH2,152.0,0.1773272736018043,,,,,False
+d,Training-gated bank,ATOH1_ERG,153.0,0.2784380591467639,,,,,False
+d,Primary bank,ATOH1_ERG,153.0,0.2784380591467639,,,,,False
+d,Training-gated bank,PITX1_ETV1,154.0,0.3635876909031252,,,,,False
+d,Primary bank,PITX1_ETV1,154.0,0.3045943386496827,,,,,False
+d,Training-gated bank,FEV_ONECUT1,155.0,0.3454145974768072,,,,,False
+d,Primary bank,FEV_ONECUT1,155.0,0.3454145974768072,,,,,False
+d,Training-gated bank,TFAP2B_FLI1,156.0,0.6014883086181566,,,,,False
+d,Primary bank,TFAP2B_FLI1,156.0,0.3606499034337402,,,,,False
+d,Training-gated bank,ATOH1_ETV4,157.0,0.3775956645662666,,,,,False
+d,Primary bank,ATOH1_ETV4,157.0,0.3775956645662666,,,,,False
+d,Training-gated bank,FOXB1_BACH2,158.0,0.3789292416957628,,,,,False
+d,Primary bank,FOXB1_BACH2,158.0,0.3789292416957628,,,,,False
+d,Training-gated bank,NEUROG2_ONECUT1,159.0,0.38520092075119594,,,,,False
+d,Primary bank,NEUROG2_ONECUT1,159.0,0.3852009207511959,,,,,False
+d,Training-gated bank,PAX2_ONECUT1,160.0,0.6370340840470935,,,,,False
+d,Primary bank,PAX2_ONECUT1,160.0,0.3890698713566961,,,,,False
+d,Training-gated bank,HOXC11_ERG,161.0,0.40601070562943187,,,,,False
+d,Primary bank,HOXC11_ERG,161.0,0.4060107056294318,,,,,False
+d,Training-gated bank,GLI3_ATF7,162.0,0.43191783043152077,,,,,False
+d,Primary bank,GLI3_ATF7,162.0,0.4319178304315207,,,,,False
+d,Training-gated bank,PITX1_BACH2,163.0,0.6474791006157317,,,,,False
+d,Primary bank,PITX1_BACH2,163.0,0.4451002290799628,,,,,False
+d,Training-gated bank,HOXB13_PAX2,164.0,1.0615844806083978,,,,,False
+d,Primary bank,HOXB13_PAX2,164.0,0.4825378788819674,,,,,False
+d,Training-gated bank,FLI1_TBX6,165.0,0.5014003065189614,,,,,False
+d,Primary bank,FLI1_TBX6,165.0,0.5014003065189614,,,,,False
+d,Training-gated bank,PAX1_FLI1,166.0,0.7656237697846656,,,,,False
+d,Primary bank,PAX1_FLI1,166.0,0.5546510887978844,,,,,False
+d,Training-gated bank,BHLHE22_ONECUT1,167.0,0.5571844371737456,,,,,False
+d,Primary bank,BHLHE22_ONECUT1,167.0,0.5571844371737456,,,,,False
+d,Training-gated bank,NEUROG2_FLI1,168.0,0.559810522992259,,,,,False
+d,Primary bank,NEUROG2_FLI1,168.0,0.559810522992259,,,,,False
+d,Training-gated bank,ETV1_T,169.0,0.5871463275560598,,,,,False
+d,Primary bank,ETV1_T,169.0,0.58714632755606,,,,,False
+d,Training-gated bank,ERG_ONECUT1,170.0,0.6476689528052932,,,,,False
+d,Primary bank,ERG_ONECUT1,170.0,0.6476689528052932,,,,,False
+d,Training-gated bank,MIXL1_ERG,171.0,0.6898863138750899,,,,,False
+d,Primary bank,MIXL1_ERG,171.0,0.6898863138750899,,,,,False
+d,Training-gated bank,ETV5_ISX,172.0,0.6914152138752903,,,,,False
+d,Primary bank,ETV5_ISX,172.0,0.6914152138752905,,,,,False
+d,Training-gated bank,BHLHE22_FLI1,173.0,0.7366874891042492,,,,,False
+d,Primary bank,BHLHE22_FLI1,173.0,0.7366874891042492,,,,,False
+d,Training-gated bank,HOXB13_TBX6,174.0,0.7401209660733724,,,,,False
+d,Primary bank,HOXB13_TBX6,174.0,0.7401209660733724,,,,,False
+d,Training-gated bank,ATOH1_BACH2,175.0,1.137263898769006,,,,,False
+d,Primary bank,ATOH1_BACH2,175.0,0.9055901847754756,,,,,False
+d,Training-gated bank,GLI3_NFE2,176.0,1.1388655026462828,,,,,False
+d,Primary bank,GLI3_NFE2,176.0,0.920876109737842,,,,,False
+d,Training-gated bank,ATOH1_ETV1,177.0,0.9256446947068222,,,,,False
+d,Primary bank,ATOH1_ETV1,177.0,0.9256446947068222,,,,,False
+d,Training-gated bank,HOXB13_ERG,178.0,1.0199297816596815,,,,,False
+d,Primary bank,HOXB13_ERG,178.0,1.0199297816596815,,,,,False
+d,Training-gated bank,DUXA_FLI1,179.0,1.043469932406944,,,,,False
+d,Primary bank,DUXA_FLI1,179.0,1.043469932406944,,,,,False
+d,Training-gated bank,BHLHE22_VSX1,180.0,1.044289254076086,,,,,False
+d,Primary bank,BHLHE22_VSX1,180.0,1.0442892540760862,,,,,False
+d,Training-gated bank,FEV_TBX6,181.0,1.2257051852921073,,,,,False
+d,Primary bank,FEV_TBX6,181.0,1.2257051852921077,,,,,False
+d,Training-gated bank,FOXD2_TBX6,182.0,1.2276145834120735,,,,,False
+d,Primary bank,FOXD2_TBX6,182.0,1.2276145834120735,,,,,False
+d,Training-gated bank,HOXC11_FLI1,183.0,1.2478244145418844,,,,,False
+d,Primary bank,HOXC11_FLI1,183.0,1.2478244145418844,,,,,False
+d,Training-gated bank,NFATC4_FLI1,184.0,2.0213443491155525,,,,,False
+d,Primary bank,NFATC4_FLI1,184.0,1.272664524177343,,,,,False
+d,Training-gated bank,E2F4_FLI1,185.0,1.9500596399437233,,,,,False
+d,Primary bank,E2F4_FLI1,185.0,1.62630096711284,,,,,False
+d,Training-gated bank,MIXL1_ETV1,186.0,1.9149114087937766,,,,,False
+d,Primary bank,MIXL1_ETV1,186.0,1.9149114087937769,,,,,False
+d,Training-gated bank,BHLHE22_ISX,187.0,2.119848150834612,,,,,False
+d,Primary bank,BHLHE22_ISX,187.0,2.119848150834612,,,,,False
+d,Training-gated bank,NEUROG2_TBX6,188.0,2.20188336361309,,,,,False
+d,Primary bank,NEUROG2_TBX6,188.0,2.1504642078775844,,,,,False
+d,Training-gated bank,BHLHE22_TBX6,189.0,2.5841436932793123,,,,,False
+d,Primary bank,BHLHE22_TBX6,189.0,2.5841436932793123,,,,,False
+d,Training-gated bank,ERG_TBX6,190.0,2.759017849249584,,,,,False
+d,Primary bank,ERG_TBX6,190.0,2.759017849249584,,,,,False
+e,Preferred gap (bp),ERG_TBX6,,7.0,,,,,
+e,Observed,ERG_TBX6,0.0,0.6154962463298794,,,,,
+e,Observed,ERG_TBX6,1.0,-0.5389965007326867,,,,,
+e,Observed,ERG_TBX6,2.0,-0.502628856561812,,,,,
+e,Observed,ERG_TBX6,3.0,-0.464888528578965,,,,,
+e,Observed,ERG_TBX6,4.0,-0.7621400520468964,,,,,
+e,Observed,ERG_TBX6,5.0,-0.1335313926245225,,,,,
+e,Observed,ERG_TBX6,6.0,0.6562426236244945,,,,,
+e,Observed,ERG_TBX6,7.0,3.257513617573615,,,,,
+e,Observed,ERG_TBX6,8.0,0.6359887667199968,,,,,
+e,Observed,ERG_TBX6,9.0,-1.0498221244986776,,,,,
+e,Observed,ERG_TBX6,10.0,0.3007541540191338,,,,,
+e,Observed,ERG_TBX6,11.0,-0.0971637484536476,,,,,
+e,Observed,ERG_TBX6,12.0,-0.8873031950009025,,,,,
+e,Observed,ERG_TBX6,13.0,-1.9252908618525773,,,,,
+e,Observed,ERG_TBX6,14.0,-0.2513144282809059,,,,,
+e,Observed,ERG_TBX6,15.0,0.6061358035703157,,,,,
+e,Observed,ERG_TBX6,16.0,0.4795730802618863,,,,,
+e,Observed,ERG_TBX6,17.0,0.3083013596545167,,,,,
+e,Observed,ERG_TBX6,18.0,-0.4519851237430572,,,,,
+e,Observed,ERG_TBX6,19.0,0.1541506798272585,,,,,
+e,Observed,ERG_TBX6,20.0,0.2595111954850848,,,,,
+e,Observed,ERG_TBX6,21.0,0.7137664677626812,,,,,
+e,Observed,ERG_TBX6,22.0,0.0,,,,,
+e,Observed,ERG_TBX6,23.0,-0.9444616088408512,,,,,
+e,Observed,ERG_TBX6,24.0,0.3364722366212129,,,,,
+e,After fixed reference,ERG_TBX6,0.0,1.4024431711814935,,,,,
+e,After fixed reference,ERG_TBX6,1.0,-0.8993979846006463,,,,,
+e,After fixed reference,ERG_TBX6,2.0,0.7019415806719056,,,,,
+e,After fixed reference,ERG_TBX6,3.0,-0.4050036220490853,,,,,
+e,After fixed reference,ERG_TBX6,4.0,-0.4967576341879643,,,,,
+e,After fixed reference,ERG_TBX6,5.0,-0.7908396329794034,,,,,
+e,After fixed reference,ERG_TBX6,6.0,0.4046888639240779,,,,,
+e,After fixed reference,ERG_TBX6,7.0,3.119128066062113,,,,,
+e,After fixed reference,ERG_TBX6,8.0,0.4302975441476688,,,,,
+e,After fixed reference,ERG_TBX6,9.0,-1.3351259577595116,,,,,
+e,After fixed reference,ERG_TBX6,10.0,0.0809812810456596,,,,,
+e,After fixed reference,ERG_TBX6,11.0,-0.352983419927773,,,,,
+e,After fixed reference,ERG_TBX6,12.0,-1.0955463420309717,,,,,
+e,After fixed reference,ERG_TBX6,13.0,-2.170390148520794,,,,,
+e,After fixed reference,ERG_TBX6,14.0,-0.3826141734677528,,,,,
+e,After fixed reference,ERG_TBX6,15.0,0.3676926845117031,,,,,
+e,After fixed reference,ERG_TBX6,16.0,0.2870988033535326,,,,,
+e,After fixed reference,ERG_TBX6,17.0,0.0150445029667358,,,,,
+e,After fixed reference,ERG_TBX6,18.0,-0.6721891771492916,,,,,
+e,After fixed reference,ERG_TBX6,19.0,0.0,,,,,
+e,After fixed reference,ERG_TBX6,20.0,0.0912074183304476,,,,,
+e,After fixed reference,ERG_TBX6,21.0,0.6271404640150973,,,,,
+e,After fixed reference,ERG_TBX6,22.0,-0.1781958389419456,,,,,
+e,After fixed reference,ERG_TBX6,23.0,-1.0775842869298524,,,,,
+e,After fixed reference,ERG_TBX6,24.0,0.4915918162178634,,,,,
+f,Preferred gap (bp),MAFA_POU3F2,,1.0,,,,,
+f,Observed,MAFA_POU3F2,0.0,0.0511433581101874,,,,,
+f,Observed,MAFA_POU3F2,1.0,2.010753636995453,,,,,
+f,Observed,MAFA_POU3F2,2.0,1.292673574742587,,,,,
+f,Observed,MAFA_POU3F2,3.0,0.0,,,,,
+f,Observed,MAFA_POU3F2,4.0,-1.4868355903417676,,,,,
+f,Observed,MAFA_POU3F2,5.0,-0.4905021507940764,,,,,
+f,Observed,MAFA_POU3F2,6.0,-0.8156673165005978,,,,,
+f,Observed,MAFA_POU3F2,7.0,-0.2603899301637734,,,,,
+f,Observed,MAFA_POU3F2,8.0,0.0225188635353499,,,,,
+f,Observed,MAFA_POU3F2,9.0,0.262364264467491,,,,,
+f,Observed,MAFA_POU3F2,10.0,0.011376686982108,,,,,
+f,Observed,MAFA_POU3F2,11.0,-0.5705448584676128,,,,,
+f,Observed,MAFA_POU3F2,12.0,0.7233761825212626,,,,,
+f,Observed,MAFA_POU3F2,13.0,-0.2520911273490783,,,,,
+f,Observed,MAFA_POU3F2,14.0,0.4590745587135453,,,,,
+f,Observed,MAFA_POU3F2,15.0,-0.1185597347245556,,,,,
+f,Observed,MAFA_POU3F2,16.0,-0.0444517625708337,,,,,
+f,Observed,MAFA_POU3F2,17.0,0.6822181100277551,,,,,
+f,Observed,MAFA_POU3F2,18.0,-0.3293828016507248,,,,,
+f,Observed,MAFA_POU3F2,19.0,0.2179125018966573,,,,,
+f,Observed,MAFA_POU3F2,20.0,-0.1287121061885736,,,,,
+f,Observed,MAFA_POU3F2,21.0,0.2403853577487159,,,,,
+f,Observed,MAFA_POU3F2,22.0,0.5745874458353897,,,,,
+f,Observed,MAFA_POU3F2,23.0,-0.0597192347016221,,,,,
+f,Observed,MAFA_POU3F2,24.0,-0.3882233016736583,,,,,
+f,After fixed reference,MAFA_POU3F2,0.0,0.2392908876655098,,,,,
+f,After fixed reference,MAFA_POU3F2,1.0,-0.0366992563764668,,,,,
+f,After fixed reference,MAFA_POU3F2,2.0,1.1169200527447214,,,,,
+f,After fixed reference,MAFA_POU3F2,3.0,0.0739254206320684,,,,,
+f,After fixed reference,MAFA_POU3F2,4.0,-1.5277482301987746,,,,,
+f,After fixed reference,MAFA_POU3F2,5.0,-0.2209050907842675,,,,,
+f,After fixed reference,MAFA_POU3F2,6.0,-0.8626744109790868,,,,,
+f,After fixed reference,MAFA_POU3F2,7.0,-0.3699266336431548,,,,,
+f,After fixed reference,MAFA_POU3F2,8.0,0.1898664127130215,,,,,
+f,After fixed reference,MAFA_POU3F2,9.0,0.2264059775783133,,,,,
+f,After fixed reference,MAFA_POU3F2,10.0,0.1922714187493213,,,,,
+f,After fixed reference,MAFA_POU3F2,11.0,-0.4138907887348617,,,,,
+f,After fixed reference,MAFA_POU3F2,12.0,0.5770457129791494,,,,,
+f,After fixed reference,MAFA_POU3F2,13.0,-0.2437056371203096,,,,,
+f,After fixed reference,MAFA_POU3F2,14.0,0.6008250346822306,,,,,
+f,After fixed reference,MAFA_POU3F2,15.0,-0.1344661430988372,,,,,
+f,After fixed reference,MAFA_POU3F2,16.0,0.0,,,,,
+f,After fixed reference,MAFA_POU3F2,17.0,0.7922571456150128,,,,,
+f,After fixed reference,MAFA_POU3F2,18.0,-0.3887792184171476,,,,,
+f,After fixed reference,MAFA_POU3F2,19.0,0.2005331874840683,,,,,
+f,After fixed reference,MAFA_POU3F2,20.0,-0.1149210363520493,,,,,
+f,After fixed reference,MAFA_POU3F2,21.0,0.2219446979263342,,,,,
+f,After fixed reference,MAFA_POU3F2,22.0,0.3661890644076727,,,,,
+f,After fixed reference,MAFA_POU3F2,23.0,-0.3486176064386647,,,,,
+f,After fixed reference,MAFA_POU3F2,24.0,-0.9115546536137854,,,,,

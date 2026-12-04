@@ -1,0 +1,5 @@
+layout,loci_before_N,excluded_with_N,eligible_loci,exposed
+primary,22838,0,22838,14628
+holdout_GSM2537231,19231,0,19231,12878
+holdout_GSM2537232,18714,0,18714,12707
+holdout_GSM2537233,20119,0,20119,13327
